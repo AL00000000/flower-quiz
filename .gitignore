@@ -1,0 +1,4 @@
+dist/
+tools/cache/*.html
+tools/cache/raw.txt
+__pycache__/

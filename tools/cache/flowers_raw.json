@@ -1,0 +1,4507 @@
+[
+ {
+  "name": "アイ",
+  "url": "https://hananokotoba.com/ai/",
+  "general": [
+   "美しい装い",
+   "あなた次第"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アイビー",
+  "url": "https://hananokotoba.com/ivy/",
+  "general": [
+   "永遠の愛",
+   "友情",
+   "不滅",
+   "結婚",
+   "誠実"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アイリス（アヤメ）",
+  "url": "https://hananokotoba.com/iris/",
+  "general": [
+   "よい便り",
+   "メッセージ",
+   "希望"
+  ],
+  "variants": {
+   "ジャーマンアイリス": [
+    "燃える思い",
+    "情熱"
+   ],
+   "カキツバタ": [
+    "幸せは必ずくる"
+   ],
+   "ハナショウブ": [
+    "うれしい知らせ",
+    "優しい心",
+    "優雅"
+   ]
+  }
+ },
+ {
+  "name": "アカネ",
+  "url": "https://hananokotoba.com/akane/",
+  "general": [
+   "私を思って",
+   "媚び"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アガパンサス",
+  "url": "https://hananokotoba.com/agapanthus/",
+  "general": [
+   "恋の訪れ",
+   "ラブレター",
+   "知的な装い"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アカンサス",
+  "url": "https://hananokotoba.com/acanthus/",
+  "general": [
+   "芸術",
+   "技巧"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アキノキリンソウ",
+  "url": "https://hananokotoba.com/goldenrod/",
+  "general": [
+   "予防",
+   "用心",
+   "警戒",
+   "励まし"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アケビ",
+  "url": "https://hananokotoba.com/akebi/",
+  "general": [
+   "才能",
+   "唯一の恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アゲラタム",
+  "url": "https://hananokotoba.com/ageratum/",
+  "general": [
+   "信頼",
+   "安楽"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アサガオ",
+  "url": "https://hananokotoba.com/asagao/",
+  "general": [
+   "はかない恋",
+   "固い絆",
+   "愛情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アザミ",
+  "url": "https://hananokotoba.com/azami/",
+  "general": [
+   "独立",
+   "報復",
+   "厳格",
+   "触れないで"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アザレア",
+  "url": "https://hananokotoba.com/azalea/",
+  "general": [
+   "節制",
+   "禁酒",
+   "恋の喜び"
+  ],
+  "variants": {
+   "赤": [
+    "節制"
+   ],
+   "白": [
+    "あなたに愛されて幸せ",
+    "充足"
+   ]
+  }
+ },
+ {
+  "name": "アジアンタム",
+  "url": "https://hananokotoba.com/adiantum/",
+  "general": [
+   "天真爛漫",
+   "繊細"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アジサイ",
+  "url": "https://hananokotoba.com/ajisai/",
+  "general": [
+   "移り気",
+   "冷淡",
+   "辛抱強さ",
+   "冷酷",
+   "無情",
+   "高慢"
+  ],
+  "variants": {
+   "白": [
+    "寛容"
+   ]
+  }
+ },
+ {
+  "name": "アジュガ",
+  "url": "https://hananokotoba.com/ajuga-hanakotoba/",
+  "general": [
+   "強い友情",
+   "心休まる家庭"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アスター / エゾギク",
+  "url": "https://hananokotoba.com/ezogiku/",
+  "general": [
+   "変化",
+   "追憶",
+   "同感",
+   "信じる恋"
+  ],
+  "variants": {
+   "赤": [
+    "変化を好む"
+   ],
+   "ピンク": [
+    "甘い夢"
+   ],
+   "白": [
+    "私を信じてください"
+   ],
+   "青": [
+    "信頼",
+    "あなたを信じているけど心配"
+   ],
+   "紫": [
+    "恋の勝利",
+    "私の愛はあなたの愛より深い"
+   ]
+  }
+ },
+ {
+  "name": "アスチルベ",
+  "url": "https://hananokotoba.com/astilbe/",
+  "general": [
+   "恋の訪れ",
+   "自由"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アセビ",
+  "url": "https://hananokotoba.com/asebi/",
+  "general": [
+   "犠牲",
+   "献身",
+   "あなたと二人で旅をしましょう"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アツモリソウ",
+  "url": "https://hananokotoba.com/atsumorisou/",
+  "general": [
+   "君を忘れない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アネモネ",
+  "url": "https://hananokotoba.com/anemone/",
+  "general": [
+   "はかない恋",
+   "恋の苦しみ",
+   "見捨てられた",
+   "見放された"
+  ],
+  "variants": {
+   "赤": [
+    "君を愛す"
+   ],
+   "白": [
+    "真実",
+    "期待",
+    "希望"
+   ],
+   "紫": [
+    "あなたを信じて待つ"
+   ]
+  }
+ },
+ {
+  "name": "アベリア",
+  "url": "https://hananokotoba.com/abelia/",
+  "general": [
+   "強運",
+   "謙虚",
+   "謙譲"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アマリリス",
+  "url": "https://hananokotoba.com/amaryllis/",
+  "general": [
+   "誇り",
+   "おしゃべり",
+   "輝くばかりの美しさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アヤメ（アイリス）",
+  "url": "https://hananokotoba.com/iris/",
+  "general": [
+   "よい便り",
+   "メッセージ",
+   "希望"
+  ],
+  "variants": {
+   "ジャーマンアイリス": [
+    "燃える思い",
+    "情熱"
+   ],
+   "カキツバタ": [
+    "幸せは必ずくる"
+   ],
+   "ハナショウブ": [
+    "うれしい知らせ",
+    "優しい心",
+    "優雅"
+   ]
+  }
+ },
+ {
+  "name": "アリウム",
+  "url": "https://hananokotoba.com/allium/",
+  "general": [
+   "深い悲しみ",
+   "正しい主張"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アルストロメリア",
+  "url": "https://hananokotoba.com/alstroemeria/",
+  "general": [
+   "持続",
+   "未来への憧れ",
+   "エキゾチック"
+  ],
+  "variants": {
+   "赤": [
+    "幸い"
+   ],
+   "白": [
+    "凛々しさ"
+   ],
+   "ピンク": [
+    "気配り"
+   ]
+  }
+ },
+ {
+  "name": "アルメリア",
+  "url": "https://hananokotoba.com/thrift/",
+  "general": [
+   "同情",
+   "思いやり",
+   "共感"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アロエ",
+  "url": "https://hananokotoba.com/aloe/",
+  "general": [
+   "苦痛",
+   "悲嘆"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アングレカム",
+  "url": "https://hananokotoba.com/angraecum/",
+  "general": [
+   "祈り",
+   "いつまでもあなたと一緒"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アンスリウム",
+  "url": "https://hananokotoba.com/anthurium/",
+  "general": [
+   "煩悩",
+   "恋にもだえる心"
+  ],
+  "variants": {
+   "赤": [
+    "情熱"
+   ],
+   "白": [
+    "熱心"
+   ],
+   "ピンク": [
+    "飾らない美しさ"
+   ]
+  }
+ },
+ {
+  "name": "アンズ",
+  "url": "https://hananokotoba.com/apricot/",
+  "general": [
+   "臆病な愛",
+   "乙女のはにかみ",
+   "疑い",
+   "疑惑"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "アンモビウム",
+  "url": "https://hananokotoba.com/winged-everlasting/",
+  "general": [
+   "不変の誓い",
+   "永遠の悲しみ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イカリソウ",
+  "url": "https://hananokotoba.com/ikarisou/",
+  "general": [
+   "君を離さない",
+   "旅立ち"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イキシア",
+  "url": "https://hananokotoba.com/ixia/",
+  "general": [
+   "誇り高い",
+   "秘めた恋",
+   "団結"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イチゴ",
+  "url": "https://hananokotoba.com/ichigo/",
+  "general": [
+   "尊重と愛情",
+   "幸福な家庭",
+   "先見の明",
+   "あなたは私を喜ばせる"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イチハツ",
+  "url": "https://hananokotoba.com/ichihatsu/",
+  "general": [
+   "使者",
+   "火の用心",
+   "付き合い上手"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イチョウ",
+  "url": "https://hananokotoba.com/ichou/",
+  "general": [
+   "荘厳",
+   "長寿",
+   "鎮魂"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イヌサフラン（コルチカム）",
+  "url": "https://hananokotoba.com/colchicum/",
+  "general": [
+   "私の最良の日々は過ぎ去った",
+   "危険な美しさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "イベリス",
+  "url": "https://hananokotoba.com/iberis/",
+  "general": [
+   "心をひきつける",
+   "初恋の思い出",
+   "甘い誘惑"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "インパチェンス",
+  "url": "https://hananokotoba.com/impatiens/",
+  "general": [
+   "鮮やかな人",
+   "強い個性"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ウスベニアオイ",
+  "url": "https://hananokotoba.com/usubeniaoi/",
+  "general": [
+   "穏やか",
+   "柔和な心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ウスベニタチアオイ",
+  "url": "https://hananokotoba.com/marsh-mallow/",
+  "general": [
+   "恩恵",
+   "慈善"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ウツギ",
+  "url": "https://hananokotoba.com/utsugi/",
+  "general": [
+   "秘密",
+   "古風"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ウメ",
+  "url": "https://hananokotoba.com/ume/",
+  "general": [
+   "高潔",
+   "忠実",
+   "忍耐"
+  ],
+  "variants": {
+   "白": [
+    "気品"
+   ]
+  }
+ },
+ {
+  "name": "エキザカム",
+  "url": "https://hananokotoba.com/exacum/",
+  "general": [
+   "あなたを愛します"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "エゴノキ",
+  "url": "https://hananokotoba.com/egonoki-hanakotoba/",
+  "general": [
+   "壮大"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "エゾギク / アスター",
+  "url": "https://hananokotoba.com/ezogiku/",
+  "general": [
+   "変化",
+   "追憶",
+   "同感",
+   "信じる恋"
+  ],
+  "variants": {
+   "赤": [
+    "変化を好む"
+   ],
+   "ピンク": [
+    "甘い夢"
+   ],
+   "白": [
+    "私を信じてください"
+   ],
+   "青": [
+    "信頼",
+    "あなたを信じているけど心配"
+   ],
+   "紫": [
+    "恋の勝利",
+    "私の愛はあなたの愛より深い"
+   ]
+  }
+ },
+ {
+  "name": "エーデルワイス",
+  "url": "https://hananokotoba.com/edelweiss/",
+  "general": [
+   "大切な思い出",
+   "勇気"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "エニシダ",
+  "url": "https://hananokotoba.com/enishida/",
+  "general": [
+   "謙遜",
+   "卑下",
+   "清潔"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "エビネ",
+  "url": "https://hananokotoba.com/ebine-hanakotoba/",
+  "general": [
+   "謙虚",
+   "謙虚な恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "エリカ",
+  "url": "https://hananokotoba.com/erica/",
+  "general": [
+   "孤独",
+   "寂しさ",
+   "博愛",
+   "良い言葉"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オウバイ",
+  "url": "https://hananokotoba.com/oubai/",
+  "general": [
+   "控えめな美",
+   "期待",
+   "恩恵"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オオイヌノフグリ",
+  "url": "https://hananokotoba.com/ooinunofuguri/",
+  "general": [
+   "忠実",
+   "信頼",
+   "清らか"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オオデマリ",
+  "url": "https://hananokotoba.com/oodemari/",
+  "general": [
+   "華やかな恋",
+   "約束を守って",
+   "天国"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オキナグサ",
+  "url": "https://hananokotoba.com/okinagusa/",
+  "general": [
+   "清純な心",
+   "告げられぬ恋",
+   "何も求めない",
+   "裏切りの恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オジギソウ",
+  "url": "https://hananokotoba.com/ojigisou/",
+  "general": [
+   "繊細な感情",
+   "感受性",
+   "敏感"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オシロイバナ",
+  "url": "https://hananokotoba.com/oshiroibana/",
+  "general": [
+   "臆病",
+   "内気",
+   "恋を疑う"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オダマキ",
+  "url": "https://hananokotoba.com/odamaki/",
+  "general": [
+   "愚か"
+  ],
+  "variants": {
+   "紫": [
+    "勝利への決意"
+   ],
+   "赤": [
+    "心配して震えている"
+   ],
+   "白": [
+    "あの方が気がかり"
+   ]
+  }
+ },
+ {
+  "name": "オトギリソウ",
+  "url": "https://hananokotoba.com/otogirisou/",
+  "general": [
+   "迷信",
+   "敵意",
+   "秘密",
+   "恨み"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オドントグロッサム",
+  "url": "https://hananokotoba.com/odontoglossum/",
+  "general": [
+   "特別な存在"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オーニソガラム",
+  "url": "https://hananokotoba.com/ornithogalum/",
+  "general": [
+   "純粋",
+   "才能"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オミナエシ",
+  "url": "https://hananokotoba.com/ominaeshi/",
+  "general": [
+   "美人",
+   "はかない恋",
+   "親切"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オリーブ",
+  "url": "https://hananokotoba.com/olive/",
+  "general": [
+   "平和",
+   "知恵"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "オレンジ",
+  "url": "https://hananokotoba.com/orange/",
+  "general": [
+   "純粋",
+   "愛らしさ",
+   "花嫁の喜び"
+  ],
+  "variants": {
+   "実": [
+    "美しさ",
+    "優しさ"
+   ],
+   "木": [
+    "寛大",
+    "気前のよさ"
+   ]
+  }
+ },
+ {
+  "name": "オンシジューム",
+  "url": "https://hananokotoba.com/oncidium/",
+  "general": [
+   "可憐",
+   "一緒に踊って"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カエデ",
+  "url": "https://hananokotoba.com/kaede/",
+  "general": [
+   "大切な思い出",
+   "美しい変化",
+   "遠慮"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ガザニア",
+  "url": "https://hananokotoba.com/gazania/",
+  "general": [
+   "あなたを誇りに思う",
+   "きらびやか",
+   "潔白"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ガジュマル",
+  "url": "https://hananokotoba.com/gajumaru/",
+  "general": [
+   "健康"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カスミソウ",
+  "url": "https://hananokotoba.com/kasumisou/",
+  "general": [
+   "清らかな心",
+   "無邪気",
+   "親切",
+   "幸福"
+  ],
+  "variants": {
+   "ピンク": [
+    "切なる願い",
+    "感激"
+   ]
+  }
+ },
+ {
+  "name": "カタクリ",
+  "url": "https://hananokotoba.com/katakuri/",
+  "general": [
+   "初恋",
+   "寂しさに耐える"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カタバミ",
+  "url": "https://hananokotoba.com/katabami/",
+  "general": [
+   "喜び",
+   "輝く心",
+   "母のやさしさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カトレア",
+  "url": "https://hananokotoba.com/cattleya/",
+  "general": [
+   "優美な貴婦人",
+   "成熟した大人の魅力",
+   "魔力",
+   "魅惑的"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カナメモチ",
+  "url": "https://hananokotoba.com/kanamemochi/",
+  "general": [
+   "賑やか"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カーネーション",
+  "url": "https://hananokotoba.com/carnation/",
+  "general": [
+   "無垢で深い愛"
+  ],
+  "variants": {
+   "赤": [
+    "母への愛"
+   ],
+   "白": [
+    "純粋な愛",
+    "私の愛は生きています"
+   ],
+   "ピンク": [
+    "女性の愛",
+    "熱愛",
+    "美しいしぐさ"
+   ],
+   "黄": [
+    "軽蔑"
+   ],
+   "紫": [
+    "誇り",
+    "気品"
+   ],
+   "青（ムーンダスト）": [
+    "永遠の幸福"
+   ]
+  }
+ },
+ {
+  "name": "カネノナルキ",
+  "url": "https://hananokotoba.com/kanenonaruki/",
+  "general": [
+   "幸運を招く",
+   "一攫千金",
+   "富"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ガーベラ",
+  "url": "https://hananokotoba.com/gerbera/",
+  "general": [
+   "希望",
+   "常に前進"
+  ],
+  "variants": {
+   "ピンク": [
+    "崇高美"
+   ],
+   "白": [
+    "希望",
+    "律儀"
+   ],
+   "赤": [
+    "神秘"
+   ],
+   "黄": [
+    "究極美",
+    "親しみやすい"
+   ],
+   "オレンジ": [
+    "我慢強さ"
+   ]
+  }
+ },
+ {
+  "name": "ガマズミ",
+  "url": "https://hananokotoba.com/gamazumi/",
+  "general": [
+   "結合",
+   "私を無視しないで"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カモミール",
+  "url": "https://hananokotoba.com/chamomile/",
+  "general": [
+   "逆境に耐える",
+   "逆境で生まれる力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カラー",
+  "url": "https://hananokotoba.com/calla/",
+  "general": [
+   "華麗なる美",
+   "乙女のしとやかさ",
+   "清浄"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カラスウリ",
+  "url": "https://hananokotoba.com/karasuuri/",
+  "general": [
+   "よき便り",
+   "誠実",
+   "男ぎらい"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カランコエ",
+  "url": "https://hananokotoba.com/kalanchoe/",
+  "general": [
+   "幸福を告げる",
+   "たくさんの小さな思い出",
+   "あなたを守る",
+   "おおらかな心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カリン",
+  "url": "https://hananokotoba.com/karin/",
+  "general": [
+   "豊麗",
+   "唯一の恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カルミア",
+  "url": "https://hananokotoba.com/kalmia/",
+  "general": [
+   "優美な女性",
+   "大きな希望",
+   "野心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カロライナジャスミン",
+  "url": "https://hananokotoba.com/carolina-jasmine-hanakotoba/",
+  "general": [
+   "甘いささやき",
+   "長寿"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カンナ",
+  "url": "https://hananokotoba.com/canna/",
+  "general": [
+   "情熱",
+   "快活",
+   "永遠",
+   "妄想"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "カンパニュラ",
+  "url": "https://hananokotoba.com/campanula/",
+  "general": [
+   "感謝",
+   "誠実",
+   "節操"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キキョウ",
+  "url": "https://hananokotoba.com/kikyou/",
+  "general": [
+   "永遠の愛",
+   "誠実",
+   "清楚",
+   "従順"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キク",
+  "url": "https://hananokotoba.com/kiku/",
+  "general": [
+   "高貴",
+   "高潔",
+   "高尚"
+  ],
+  "variants": {
+   "赤": [
+    "あなたを愛してます"
+   ],
+   "白": [
+    "真実"
+   ],
+   "黄": [
+    "破れた恋"
+   ]
+  }
+ },
+ {
+  "name": "キバナコスモス",
+  "url": "https://hananokotoba.com/kibanakosumosu/",
+  "general": [
+   "野性的な美しさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ギボウシ",
+  "url": "https://hananokotoba.com/giboushi/",
+  "general": [
+   "沈静"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キョウチクトウ",
+  "url": "https://hananokotoba.com/kyouchikutou/",
+  "general": [
+   "注意",
+   "危険",
+   "用心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キリ",
+  "url": "https://hananokotoba.com/kiri/",
+  "general": [
+   "高尚"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キンギョソウ",
+  "url": "https://hananokotoba.com/kingyosou/",
+  "general": [
+   "おしゃべり",
+   "でしゃばり",
+   "おせっかい",
+   "推測ではやはりNO"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キンセンカ",
+  "url": "https://hananokotoba.com/kinsenka/",
+  "general": [
+   "別れの悲しみ",
+   "悲嘆",
+   "寂しさ",
+   "失望"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "キンモクセイ",
+  "url": "https://hananokotoba.com/kinmokusei/",
+  "general": [
+   "謙虚",
+   "気高い人"
+  ],
+  "variants": {
+   "ギンモクセイ": [
+    "初恋"
+   ]
+  }
+ },
+ {
+  "name": "グズマニア",
+  "url": "https://hananokotoba.com/guzmania/",
+  "general": [
+   "理想の夫婦",
+   "情熱"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クチナシ",
+  "url": "https://hananokotoba.com/kuchinashi/",
+  "general": [
+   "とても幸せです",
+   "喜びを運ぶ",
+   "洗練",
+   "優雅"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "グラジオラス",
+  "url": "https://hananokotoba.com/gladiolus/",
+  "general": [
+   "密会",
+   "用心",
+   "思い出",
+   "忘却",
+   "勝利"
+  ],
+  "variants": {
+   "赤": [
+    "堅固",
+    "用心深い"
+   ],
+   "ピンク": [
+    "たゆまぬ努力",
+    "ひたむきな愛",
+    "満足"
+   ],
+   "紫": [
+    "情熱的な恋"
+   ]
+  }
+ },
+ {
+  "name": "クリ",
+  "url": "https://hananokotoba.com/chestnut/",
+  "general": [
+   "私に対して公平であれ",
+   "贅沢"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クリスマスローズ",
+  "url": "https://hananokotoba.com/christmasrose/",
+  "general": [
+   "私の不安をやわらげて",
+   "慰め",
+   "中傷"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クルクマ",
+  "url": "https://hananokotoba.com/curcuma/",
+  "general": [
+   "あなたの姿に酔いしれる"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クレオメ",
+  "url": "https://hananokotoba.com/cleome/",
+  "general": [
+   "秘密のひととき",
+   "あなたの容姿に酔う"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クレマチス",
+  "url": "https://hananokotoba.com/clematis/",
+  "general": [
+   "精神の美",
+   "旅人の喜び",
+   "策略"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "グロキシニア",
+  "url": "https://hananokotoba.com/gloxinia/",
+  "general": [
+   "華やかな日々",
+   "艶麗",
+   "媚態"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クロッカス",
+  "url": "https://hananokotoba.com/crocus/",
+  "general": [
+   "青春の喜び",
+   "切望"
+  ],
+  "variants": {
+   "紫": [
+    "愛の後悔"
+   ],
+   "黄": [
+    "私を信じて"
+   ]
+  }
+ },
+ {
+  "name": "クローバー",
+  "url": "https://hananokotoba.com/clover/",
+  "general": [
+   "私を思って",
+   "幸運",
+   "約束",
+   "復讐"
+  ],
+  "variants": {
+   "四つ葉": [
+    "幸運",
+    "私のものになって"
+   ],
+   "白": [
+    "私を思って",
+    "約束"
+   ],
+   "赤": [
+    "勤勉"
+   ]
+  }
+ },
+ {
+  "name": "クロユリ",
+  "url": "https://hananokotoba.com/kuroyuri/",
+  "general": [
+   "恋",
+   "呪い"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "グロリオサ",
+  "url": "https://hananokotoba.com/gloriosa/",
+  "general": [
+   "栄光",
+   "勇敢"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "クンシラン",
+  "url": "https://hananokotoba.com/kunshiran/",
+  "general": [
+   "高貴",
+   "誠実",
+   "情け深い"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ケイトウ",
+  "url": "https://hananokotoba.com/keitou/",
+  "general": [
+   "おしゃれ",
+   "気取り",
+   "風変わり"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ゲッカビジン",
+  "url": "https://hananokotoba.com/gekkabijin/",
+  "general": [
+   "はかない美",
+   "はかない恋",
+   "あでやかな美人"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ゲッケイジュ",
+  "url": "https://hananokotoba.com/laurel/",
+  "general": [
+   "栄光",
+   "勝利",
+   "栄誉"
+  ],
+  "variants": {
+   "花": [
+    "裏切り"
+   ],
+   "葉": [
+    "私は死ぬまで変わりません"
+   ]
+  }
+ },
+ {
+  "name": "コウテイダリア",
+  "url": "https://hananokotoba.com/kouteidahlia/",
+  "general": [
+   "乙女の真心",
+   "乙女の純潔"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "コスモス",
+  "url": "https://hananokotoba.com/cosmos/",
+  "general": [
+   "乙女の真心",
+   "調和",
+   "謙虚"
+  ],
+  "variants": {
+   "赤": [
+    "愛情",
+    "調和"
+   ],
+   "白": [
+    "優美"
+   ],
+   "ピンク": [
+    "純潔"
+   ]
+  }
+ },
+ {
+  "name": "コチョウラン",
+  "url": "https://hananokotoba.com/kochouran/",
+  "general": [
+   "幸福が飛んでくる",
+   "純粋な愛"
+  ],
+  "variants": {
+   "白": [
+    "清純"
+   ],
+   "ピンク": [
+    "あなたを愛してます"
+   ]
+  }
+ },
+ {
+  "name": "ゴデチア",
+  "url": "https://hananokotoba.com/godetia/",
+  "general": [
+   "変わらぬ愛",
+   "お慕いいたします"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "コデマリ",
+  "url": "https://hananokotoba.com/kodemari/",
+  "general": [
+   "優雅",
+   "上品",
+   "友情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "コブシ",
+  "url": "https://hananokotoba.com/kobushi/",
+  "general": [
+   "友情",
+   "友愛",
+   "愛らしさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ゴボウ",
+  "url": "https://hananokotoba.com/gobou/",
+  "general": [
+   "私にさわらないで",
+   "しつこくせがむ",
+   "用心",
+   "いじめないで"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "コリウス",
+  "url": "https://hananokotoba.com/coleus/",
+  "general": [
+   "かなわぬ恋",
+   "善良な家風",
+   "健康"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "コルチカム（イヌサフラン）",
+  "url": "https://hananokotoba.com/colchicum/",
+  "general": [
+   "私の最良の日々は過ぎ去った",
+   "危険な美しさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サイネリア（シネラリア）",
+  "url": "https://hananokotoba.com/cneraria/",
+  "general": [
+   "いつも快活",
+   "喜び"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サギソウ",
+  "url": "https://hananokotoba.com/sagisou/",
+  "general": [
+   "清純",
+   "繊細",
+   "夢でもあなたを想う"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サクラ",
+  "url": "https://hananokotoba.com/sakura/",
+  "general": [
+   "精神の美",
+   "優美な女性"
+  ],
+  "variants": {
+   "ソメイヨシノ": [
+    "純潔",
+    "優れた美人"
+   ],
+   "シダレザクラ": [
+    "優美",
+    "ごまかし"
+   ],
+   "サトザクラ、ヤエザクラ": [
+    "豊かな教養",
+    "善良な教育",
+    "しとやか"
+   ],
+   "ヤマザクラ": [
+    "あなたに微笑む",
+    "純潔",
+    "高尚",
+    "淡白",
+    "美麗"
+   ],
+   "フユザクラ": [
+    "冷静"
+   ],
+   "カンザクラ": [
+    "気まぐれ"
+   ]
+  }
+ },
+ {
+  "name": "サクラソウ",
+  "url": "https://hananokotoba.com/sakurasou/",
+  "general": [
+   "初恋",
+   "憧れ",
+   "純潔"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ザクロ",
+  "url": "https://hananokotoba.com/zakuro/",
+  "general": [],
+  "variants": {
+   "花": [
+    "円熟した優雅さ"
+   ],
+   "実": [
+    "愚かしさ",
+    "結合"
+   ]
+  }
+ },
+ {
+  "name": "サザンカ",
+  "url": "https://hananokotoba.com/sazanka/",
+  "general": [
+   "困難に打ち克つ",
+   "ひたむきさ"
+  ],
+  "variants": {
+   "赤": [
+    "謙譲",
+    "あなたがもっとも美しい"
+   ],
+   "白": [
+    "愛嬌",
+    "あなたは私の愛を退ける"
+   ],
+   "ピンク": [
+    "永遠の愛"
+   ]
+  }
+ },
+ {
+  "name": "サツキ",
+  "url": "https://hananokotoba.com/satsuki/",
+  "general": [
+   "節制"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サフラン",
+  "url": "https://hananokotoba.com/saffron/",
+  "general": [
+   "歓喜",
+   "過度をつつしめ",
+   "濫用するな"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サボテン",
+  "url": "https://hananokotoba.com/saboten/",
+  "general": [
+   "燃える心",
+   "偉大",
+   "温かい心",
+   "枯れない愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サルスベリ",
+  "url": "https://hananokotoba.com/sarusuberi/",
+  "general": [
+   "雄弁",
+   "愛嬌",
+   "不用意"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サルビア",
+  "url": "https://hananokotoba.com/salvia/",
+  "general": [
+   "尊敬",
+   "知恵",
+   "良い家庭",
+   "家族愛"
+  ],
+  "variants": {
+   "赤": [
+    "燃える思い"
+   ],
+   "青": [
+    "尊敬",
+    "知恵"
+   ]
+  }
+ },
+ {
+  "name": "サワギキョウ",
+  "url": "https://hananokotoba.com/sawagikyou/",
+  "general": [
+   "高貴",
+   "悪意",
+   "特異な才能"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サンザシ",
+  "url": "https://hananokotoba.com/sanzashi/",
+  "general": [
+   "希望",
+   "慎重"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サンシュユ",
+  "url": "https://hananokotoba.com/sanshuyu/",
+  "general": [
+   "持続",
+   "耐久",
+   "気丈な愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サンダーソニア",
+  "url": "https://hananokotoba.com/sandersonia/",
+  "general": [
+   "望郷",
+   "祈り",
+   "愛嬌"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サントリナ",
+  "url": "https://hananokotoba.com/cotton-lavender/",
+  "general": [
+   "悪を遠ざける",
+   "移り気な人"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "サンビタリア",
+  "url": "https://hananokotoba.com/sanvitalia/",
+  "general": [
+   "私を見つめて"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シオン",
+  "url": "https://hananokotoba.com/shion/",
+  "general": [
+   "追憶",
+   "君を忘れない",
+   "遠方にある人を思う"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ジギタリス",
+  "url": "https://hananokotoba.com/digitalis/",
+  "general": [
+   "不誠実",
+   "熱愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シクラメン",
+  "url": "https://hananokotoba.com/cyclamen/",
+  "general": [
+   "遠慮",
+   "気後れ",
+   "内気",
+   "はにかみ"
+  ],
+  "variants": {
+   "赤": [
+    "嫉妬"
+   ],
+   "白": [
+    "清純"
+   ],
+   "ピンク": [
+    "憧れ",
+    "内気",
+    "はにかみ"
+   ]
+  }
+ },
+ {
+  "name": "ジニア",
+  "url": "https://hananokotoba.com/zinnia/",
+  "general": [
+   "不在の友を思う",
+   "注意を怠るな"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シネラリア（サイネリア）",
+  "url": "https://hananokotoba.com/cneraria/",
+  "general": [
+   "いつも快活",
+   "喜び"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シバザクラ",
+  "url": "https://hananokotoba.com/shibazakura/",
+  "general": [
+   "合意",
+   "一致",
+   "臆病な心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シーマニア",
+  "url": "https://hananokotoba.com/bolivian-sunset/",
+  "general": [
+   "繁栄",
+   "コミュニケーション"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シモツケ",
+  "url": "https://hananokotoba.com/shimotsuke/",
+  "general": [
+   "はかなさ",
+   "無駄",
+   "無益"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シャガ",
+  "url": "https://hananokotoba.com/shaga/",
+  "general": [
+   "反抗",
+   "友人が多い"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シャクナゲ",
+  "url": "https://hananokotoba.com/shakunage/",
+  "general": [
+   "威厳",
+   "荘厳",
+   "危険"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シャクヤク",
+  "url": "https://hananokotoba.com/shakuyaku/",
+  "general": [
+   "恥じらい",
+   "はにかみ",
+   "謙遜"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シャコバサボテン",
+  "url": "https://hananokotoba.com/shakobasaboten/",
+  "general": [
+   "一時の美",
+   "美しい眺め"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シャスタ・デイジー",
+  "url": "https://hananokotoba.com/shasta-daisy/",
+  "general": [
+   "忍耐"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ジャスミン",
+  "url": "https://hananokotoba.com/jasmine/",
+  "general": [
+   "愛想のよい",
+   "優美",
+   "愛らしさ",
+   "官能的"
+  ],
+  "variants": {
+   "白": [
+    "温順",
+    "柔和",
+    "好色"
+   ],
+   "黄": [
+    "優美",
+    "優雅"
+   ],
+   "ハゴロモジャスミン": [
+    "愛嬌",
+    "気立ての良さ"
+   ]
+  }
+ },
+ {
+  "name": "シュウカイドウ",
+  "url": "https://hananokotoba.com/shuukaidou/",
+  "general": [
+   "恋の悩み",
+   "片想い"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シュウメイギク",
+  "url": "https://hananokotoba.com/shuumeigiku/",
+  "general": [
+   "薄れゆく愛",
+   "忍耐"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シュンラン",
+  "url": "https://hananokotoba.com/shunran/",
+  "general": [
+   "控えめな美"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シラー",
+  "url": "https://hananokotoba.com/scilla/",
+  "general": [
+   "寂しさ",
+   "哀れ",
+   "多感な心",
+   "変わらない愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シルクジャスミン",
+  "url": "https://hananokotoba.com/silkjasmine/",
+  "general": [
+   "純真な心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ジンジャー",
+  "url": "https://hananokotoba.com/ginger-lily/",
+  "general": [
+   "豊かな心",
+   "無駄なこと"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ジンチョウゲ",
+  "url": "https://hananokotoba.com/jinchouge/",
+  "general": [
+   "栄光",
+   "不死",
+   "不滅",
+   "永遠"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "シンビジウム",
+  "url": "https://hananokotoba.com/cymbidium/",
+  "general": [
+   "飾らない心",
+   "素朴",
+   "高貴な美人",
+   "華やかな恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スイカズラ",
+  "url": "https://hananokotoba.com/suikazura/",
+  "general": [
+   "愛の絆",
+   "献身的な愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スイセン",
+  "url": "https://hananokotoba.com/suisen/",
+  "general": [
+   "うぬぼれ",
+   "自己愛"
+  ],
+  "variants": {
+   "黄": [
+    "もう一度愛してほしい",
+    "私のもとへ帰って"
+   ],
+   "ラッパスイセン": [
+    "尊敬",
+    "報われぬ恋"
+   ],
+   "クチベニズイセン": [
+    "すてきな装い"
+   ]
+  }
+ },
+ {
+  "name": "スイセンノウ",
+  "url": "https://hananokotoba.com/rose-campion/",
+  "general": [
+   "私の愛は不変"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スイートアリッサム",
+  "url": "https://hananokotoba.com/sweetalyssum/",
+  "general": [
+   "優美",
+   "美しさに優る価値"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スイートピー",
+  "url": "https://hananokotoba.com/sweetpea/",
+  "general": [
+   "門出",
+   "別離",
+   "ほのかな喜び",
+   "優しい思い出"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スイレン",
+  "url": "https://hananokotoba.com/suiren/",
+  "general": [
+   "清純な心",
+   "信頼",
+   "信仰"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スカビオサ",
+  "url": "https://hananokotoba.com/scabiosa/",
+  "general": [
+   "不幸な愛",
+   "私はすべてを失った"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スグリ",
+  "url": "https://hananokotoba.com/suguri/",
+  "general": [
+   "あなたの不機嫌が私を苦しめる",
+   "私はあなたを喜ばせる"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スズカケノキ（プラタナス）",
+  "url": "https://hananokotoba.com/platanus/",
+  "general": [
+   "天才",
+   "好奇心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ススキ",
+  "url": "https://hananokotoba.com/susuki/",
+  "general": [
+   "活力",
+   "心が通じる"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スズラン",
+  "url": "https://hananokotoba.com/suzuran/",
+  "general": [
+   "再び幸せが訪れる",
+   "純粋",
+   "純潔",
+   "謙遜"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スターチス",
+  "url": "https://hananokotoba.com/statice/",
+  "general": [
+   "変わらぬ心",
+   "途絶えぬ記憶"
+  ],
+  "variants": {
+   "紫": [
+    "しとやか",
+    "上品"
+   ],
+   "ピンク": [
+    "永久不変"
+   ],
+   "黄": [
+    "愛の喜び",
+    "誠実"
+   ]
+  }
+ },
+ {
+  "name": "ステルンベルギア",
+  "url": "https://hananokotoba.com/sternbergia/",
+  "general": [
+   "待ちきれない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ストケシア",
+  "url": "https://hananokotoba.com/stokesia/",
+  "general": [
+   "追想",
+   "清楚な娘"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ストック",
+  "url": "https://hananokotoba.com/stock/",
+  "general": [
+   "永遠の美",
+   "愛情の絆",
+   "求愛"
+  ],
+  "variants": {
+   "赤": [
+    "私を信じて"
+   ],
+   "ピンク": [
+    "ふくよかな愛情"
+   ],
+   "白": [
+    "思いやり",
+    "ひそやかな愛"
+   ],
+   "紫": [
+    "おおらかな愛情"
+   ],
+   "黄": [
+    "さびしい恋"
+   ]
+  }
+ },
+ {
+  "name": "ストレプトカーパス",
+  "url": "https://hananokotoba.com/streptocarpus/",
+  "general": [
+   "ささやきに耳を傾けて",
+   "信頼に応える"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ストレリチア",
+  "url": "https://hananokotoba.com/strelitzia/",
+  "general": [
+   "気取った恋",
+   "恋する伊達者"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スノードロップ",
+  "url": "https://hananokotoba.com/snowdrop/",
+  "general": [
+   "希望",
+   "慰め"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スノーフレーク",
+  "url": "https://hananokotoba.com/snowflake/",
+  "general": [
+   "純粋",
+   "純潔",
+   "汚れなき心",
+   "皆をひきつける魅力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スパティフィラム",
+  "url": "https://hananokotoba.com/spathiphyllum/",
+  "general": [
+   "上品な淑女",
+   "清らかな心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "スミレ",
+  "url": "https://hananokotoba.com/sumire/",
+  "general": [
+   "謙虚",
+   "誠実",
+   "小さな幸せ"
+  ],
+  "variants": {
+   "紫": [
+    "貞節",
+    "愛"
+   ],
+   "白": [
+    "あどけない恋",
+    "無邪気な恋",
+    "純潔"
+   ],
+   "黄": [
+    "田園の幸福",
+    "つつましい喜び"
+   ]
+  }
+ },
+ {
+  "name": "スモモ",
+  "url": "https://hananokotoba.com/sumomo/",
+  "general": [
+   "誤解"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ゼフィランサス",
+  "url": "https://hananokotoba.com/zephyranthes/",
+  "general": [
+   "汚れなき愛",
+   "便りがある",
+   "期待"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ゼラニウム",
+  "url": "https://hananokotoba.com/geranium/",
+  "general": [
+   "尊敬",
+   "信頼",
+   "真の友情"
+  ],
+  "variants": {
+   "赤": [
+    "君ありて幸福"
+   ],
+   "ピンク": [
+    "決心",
+    "決意"
+   ],
+   "白": [
+    "私はあなたの愛を信じない"
+   ],
+   "黄": [
+    "予期せぬ出会い"
+   ],
+   "緋色": [
+    "メランコニー（憂うつ）"
+   ]
+  }
+ },
+ {
+  "name": "セリ",
+  "url": "https://hananokotoba.com/seri/",
+  "general": [
+   "清廉で高潔",
+   "貧しくても高潔"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "セントポーリア",
+  "url": "https://hananokotoba.com/saintpaulia/",
+  "general": [
+   "小さな愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "センニチコウ",
+  "url": "https://hananokotoba.com/sennichikou/",
+  "general": [
+   "色あせぬ愛",
+   "不朽"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "タイサンボク",
+  "url": "https://hananokotoba.com/taisanboku/",
+  "general": [
+   "前途洋洋",
+   "壮麗"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "タイム",
+  "url": "https://hananokotoba.com/thyme/",
+  "general": [
+   "勇気",
+   "活動力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "タケ",
+  "url": "https://hananokotoba.com/take/",
+  "general": [
+   "節度",
+   "節操のある"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "タチアオイ",
+  "url": "https://hananokotoba.com/tachiaoi/",
+  "general": [
+   "大望",
+   "野心",
+   "豊かな実り",
+   "気高く威厳に満ちた美"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ダチュラ",
+  "url": "https://hananokotoba.com/datura/",
+  "general": [
+   "愛嬌",
+   "偽りの魅力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ダリア",
+  "url": "https://hananokotoba.com/dahlia/",
+  "general": [
+   "華麗",
+   "優雅",
+   "気品",
+   "移り気",
+   "不安定"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "タンジー",
+  "url": "https://hananokotoba.com/tansy/",
+  "general": [
+   "あなたとの戦いを宣言する",
+   "抵抗",
+   "婦人の美徳"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "タンポポ",
+  "url": "https://hananokotoba.com/tanpopo/",
+  "general": [
+   "愛の神託",
+   "神託",
+   "真心の愛",
+   "別離"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "チューベローズ",
+  "url": "https://hananokotoba.com/tuberose/",
+  "general": [
+   "危険な快楽"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "チューリップ",
+  "url": "https://hananokotoba.com/tulip/",
+  "general": [
+   "思いやり"
+  ],
+  "variants": {
+   "赤": [
+    "愛の告白"
+   ],
+   "白": [
+    "失われた愛"
+   ],
+   "ピンク": [
+    "愛の芽生え",
+    "誠実な愛"
+   ],
+   "黄": [
+    "望みのない恋",
+    "名声"
+   ],
+   "紫": [
+    "不滅の愛"
+   ]
+  }
+ },
+ {
+  "name": "ツキミソウ",
+  "url": "https://hananokotoba.com/tsukimisou/",
+  "general": [
+   "無言の愛情",
+   "移り気"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ツクシ",
+  "url": "https://hananokotoba.com/tsukushi/",
+  "general": [
+   "向上心",
+   "意外",
+   "驚き"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ツツジ",
+  "url": "https://hananokotoba.com/tsutsuji/",
+  "general": [
+   "節度",
+   "慎み"
+  ],
+  "variants": {
+   "赤": [
+    "恋の喜び"
+   ],
+   "白": [
+    "初恋"
+   ]
+  }
+ },
+ {
+  "name": "ツバキ",
+  "url": "https://hananokotoba.com/tsubaki/",
+  "general": [
+   "控えめな優しさ",
+   "誇り"
+  ],
+  "variants": {
+   "赤": [
+    "控えめな素晴らしさ",
+    "気取らない優美さ",
+    "謙虚な美徳"
+   ],
+   "白": [
+    "完全なる美しさ",
+    "申し分のない魅力",
+    "至上の愛らしさ"
+   ],
+   "ピンク": [
+    "控えめな美",
+    "控えめな愛",
+    "慎み深い"
+   ]
+  }
+ },
+ {
+  "name": "ツユクサ",
+  "url": "https://hananokotoba.com/tsuyukusa/",
+  "general": [
+   "なつかしい関係"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ツルニチニチソウ",
+  "url": "https://hananokotoba.com/tsurunichinichisou/",
+  "general": [
+   "楽しき思い出",
+   "幼なじみ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ツワブキ",
+  "url": "https://hananokotoba.com/tsuwabuki/",
+  "general": [
+   "謙譲",
+   "困難に負けない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ツンベルギア",
+  "url": "https://hananokotoba.com/thunbergia/",
+  "general": [
+   "黒い瞳",
+   "美しい瞳"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "デイジー",
+  "url": "https://hananokotoba.com/daisy/",
+  "general": [
+   "純潔",
+   "美人",
+   "平和",
+   "希望"
+  ],
+  "variants": {
+   "赤": [
+    "無意識"
+   ],
+   "白": [
+    "無邪気"
+   ]
+  }
+ },
+ {
+  "name": "ディモルフォセカ",
+  "url": "https://hananokotoba.com/dimorphotheca/",
+  "general": [
+   "富",
+   "豊富"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "デルフィニウム",
+  "url": "https://hananokotoba.com/delphinium/",
+  "general": [
+   "清明"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "デンドロビウム",
+  "url": "https://hananokotoba.com/dendrobium/",
+  "general": [
+   "わがままな美人"
+  ],
+  "variants": {
+   "デンファレ": [
+    "わがままな美人",
+    "お似合いのふたり",
+    "魅惑",
+    "有能"
+   ]
+  }
+ },
+ {
+  "name": "ドウダンツツジ",
+  "url": "https://hananokotoba.com/doudantsutsuji/",
+  "general": [
+   "上品",
+   "節制"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "トウワタ",
+  "url": "https://hananokotoba.com/asclepias/",
+  "general": [
+   "私を行かせて",
+   "心変わり"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ドクダミ",
+  "url": "https://hananokotoba.com/dokudami/",
+  "general": [
+   "野生",
+   "白い追憶"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "トケイソウ",
+  "url": "https://hananokotoba.com/tokeisou/",
+  "general": [
+   "聖なる愛",
+   "信仰",
+   "宗教的熱情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "トサミズキ",
+  "url": "https://hananokotoba.com/tosamizuki/",
+  "general": [
+   "清楚",
+   "優雅",
+   "伝言"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ドラセナ",
+  "url": "https://hananokotoba.com/dracaena/",
+  "general": [
+   "幸福"
+  ],
+  "variants": {
+   "ドラセナ・フラグランス（幸福の木）": [
+    "幸福",
+    "隠しきれない幸せ"
+   ],
+   "ドラセナ・コンシンネ": [
+    "真実さ"
+   ],
+   "ドラセナ・サンデリアーナ（ミリオンバンブー）": [
+    "開運",
+    "長寿"
+   ]
+  }
+ },
+ {
+  "name": "トリカブト",
+  "url": "https://hananokotoba.com/torikabuto/",
+  "general": [
+   "騎士道",
+   "栄光",
+   "人嫌い",
+   "厭世家",
+   "復讐"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "トリトマ",
+  "url": "https://hananokotoba.com/tritoma/",
+  "general": [
+   "恋するつらさ",
+   "あなたを思うと胸が痛む"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "トルコキキョウ",
+  "url": "https://hananokotoba.com/lisianthus/",
+  "general": [
+   "すがすがしい美しさ",
+   "優美",
+   "希望"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "トレニア",
+  "url": "https://hananokotoba.com/bluewings/",
+  "general": [
+   "ひらめき",
+   "愛嬌"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ナシ",
+  "url": "https://hananokotoba.com/nashi/",
+  "general": [
+   "愛情"
+  ],
+  "variants": {
+   "木": [
+    "慰め",
+    "癒し"
+   ]
+  }
+ },
+ {
+  "name": "ナスタチウム",
+  "url": "https://hananokotoba.com/nasturtium/",
+  "general": [
+   "愛国心",
+   "勝利",
+   "困難に打ち克つ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ナズナ",
+  "url": "https://hananokotoba.com/nazuna/",
+  "general": [
+   "あなたに私のすべてを捧げます"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ナツツバキ",
+  "url": "https://hananokotoba.com/natsutsubaki/",
+  "general": [
+   "はかない美しさ",
+   "愛らしさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ナデシコ",
+  "url": "https://hananokotoba.com/nadeshiko/",
+  "general": [
+   "大胆",
+   "純愛",
+   "貞節"
+  ],
+  "variants": {
+   "ピンク": [
+    "純粋な愛"
+   ],
+   "赤": [
+    "純粋で燃えるような愛"
+   ],
+   "白": [
+    "器用",
+    "才能"
+   ]
+  }
+ },
+ {
+  "name": "ナナカマド",
+  "url": "https://hananokotoba.com/nanakamado/",
+  "general": [
+   "慎重",
+   "賢明",
+   "私はあなたを見守る"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ナノハナ",
+  "url": "https://hananokotoba.com/nanohana/",
+  "general": [
+   "快活",
+   "明るさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ナンテン",
+  "url": "https://hananokotoba.com/nanten/",
+  "general": [
+   "私の愛は増すばかり",
+   "良い家庭"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ニゲラ",
+  "url": "https://hananokotoba.com/nigella/",
+  "general": [
+   "当惑",
+   "ひそかな喜び"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ニチニチソウ",
+  "url": "https://hananokotoba.com/nichinichisou/",
+  "general": [
+   "楽しい思い出"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ニッコウキスゲ",
+  "url": "https://hananokotoba.com/nikkoukisuge/",
+  "general": [
+   "日々あらたに",
+   "心安らぐ人"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ニリンソウ",
+  "url": "https://hananokotoba.com/nirinsou/",
+  "general": [
+   "友情",
+   "協力",
+   "ずっと離れない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ネジバナ",
+  "url": "https://hananokotoba.com/nejibana/",
+  "general": [
+   "思慕"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ネムノキ",
+  "url": "https://hananokotoba.com/nemunoki/",
+  "general": [
+   "歓喜",
+   "胸のときめき"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ネモフィラ",
+  "url": "https://hananokotoba.com/nemophila/",
+  "general": [
+   "どこでも成功",
+   "可憐",
+   "あなたを許す"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ネリネ",
+  "url": "https://hananokotoba.com/nerine/",
+  "general": [
+   "また会う日を楽しみに",
+   "忍耐",
+   "箱入り娘"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ノウゼンカズラ",
+  "url": "https://hananokotoba.com/nouzenkazura/",
+  "general": [
+   "名声",
+   "名誉"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ノコギリソウ",
+  "url": "https://hananokotoba.com/nokogirisou/",
+  "general": [
+   "戦い",
+   "勇敢",
+   "治癒"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ノースポール",
+  "url": "https://hananokotoba.com/northpole/",
+  "general": [
+   "誠実",
+   "冬の足音",
+   "高潔"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "バイカウツギ",
+  "url": "https://hananokotoba.com/baikautsugi/",
+  "general": [
+   "回想",
+   "気品"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "パイナップル",
+  "url": "https://hananokotoba.com/pineapple/",
+  "general": [
+   "あなたは完全です"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハイビスカス",
+  "url": "https://hananokotoba.com/hibiscus/",
+  "general": [
+   "繊細な美",
+   "新しい恋"
+  ],
+  "variants": {
+   "赤": [
+    "常に新しい美",
+    "勇敢"
+   ],
+   "白": [
+    "艶美"
+   ]
+  }
+ },
+ {
+  "name": "バイモ",
+  "url": "https://hananokotoba.com/baimo/",
+  "general": [
+   "謙虚な心",
+   "才能"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハギ",
+  "url": "https://hananokotoba.com/hagi/",
+  "general": [
+   "思案",
+   "内気",
+   "柔軟な精神"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "パキラ",
+  "url": "https://hananokotoba.com/pachira/",
+  "general": [
+   "快活",
+   "勝利"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハゲイトウ",
+  "url": "https://hananokotoba.com/hageitou/",
+  "general": [
+   "不老不死"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハコベ",
+  "url": "https://hananokotoba.com/hakobe/",
+  "general": [
+   "ランデブー",
+   "愛らしい"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハス",
+  "url": "https://hananokotoba.com/hasu/",
+  "general": [
+   "清らかな心",
+   "神聖",
+   "離れゆく愛",
+   "雄弁"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナカイドウ",
+  "url": "https://hananokotoba.com/hanakaidou/",
+  "general": [
+   "温和",
+   "美人の眠り",
+   "艶麗"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナキリン",
+  "url": "https://hananokotoba.com/hanakirin/",
+  "general": [
+   "早くキスして",
+   "逆境に耐える"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナズオウ",
+  "url": "https://hananokotoba.com/hanazuou/",
+  "general": [
+   "裏切り",
+   "不信仰"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナトラノオ",
+  "url": "https://hananokotoba.com/hanatoranoo/",
+  "general": [
+   "望みの成就",
+   "達成",
+   "希望"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナニラ",
+  "url": "https://hananokotoba.com/hananira/",
+  "general": [
+   "悲しい別れ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナビシソウ",
+  "url": "https://hananokotoba.com/california-poppy/",
+  "general": [
+   "富",
+   "成功",
+   "私を拒絶しないで"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハナミズキ",
+  "url": "https://hananokotoba.com/hanamizuki/",
+  "general": [
+   "永続性",
+   "返礼",
+   "私の想いを受けてください"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "バーベナ",
+  "url": "https://hananokotoba.com/verbena/",
+  "general": [
+   "魔力",
+   "魅力"
+  ],
+  "variants": {
+   "赤": [
+    "団結"
+   ],
+   "白": [
+    "私のために祈ってください"
+   ],
+   "ピンク": [
+    "家族の和合"
+   ],
+   "紫": [
+    "私はあなたに同情します",
+    "後悔"
+   ]
+  }
+ },
+ {
+  "name": "ハボタン",
+  "url": "https://hananokotoba.com/habotan/",
+  "general": [
+   "祝福",
+   "物事に動じない",
+   "利益"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハマナス",
+  "url": "https://hananokotoba.com/hamanasu/",
+  "general": [
+   "悲しくそして美しく"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハマユウ",
+  "url": "https://hananokotoba.com/hamayuu/",
+  "general": [
+   "どこか遠くへ",
+   "汚れのない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "バラ",
+  "url": "https://hananokotoba.com/bara/",
+  "general": [
+   "愛",
+   "美"
+  ],
+  "variants": {
+   "赤": [
+    "あなたを愛してます",
+    "愛情",
+    "美",
+    "情熱",
+    "熱烈な恋"
+   ],
+   "白": [
+    "純潔",
+    "私はあなたにふさわしい",
+    "深い尊敬"
+   ],
+   "ピンク": [
+    "しとやか",
+    "上品",
+    "感銘"
+   ],
+   "青": [
+    "夢かなう",
+    "不可能",
+    "奇跡",
+    "神の祝福"
+   ],
+   "黄": [
+    "愛情の薄らぎ",
+    "嫉妬",
+    "友情"
+   ],
+   "赤いつぼみ": [
+    "純粋と愛らしさ",
+    "純粋な愛に染まる"
+   ],
+   "白いつぼみ": [
+    "恋をするには若すぎる",
+    "少女時代"
+   ],
+   "トゲ": [
+    "不幸中の幸い"
+   ]
+  }
+ },
+ {
+  "name": "ハルジオン",
+  "url": "https://hananokotoba.com/harujion/",
+  "general": [
+   "追想の愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ハルシャギク",
+  "url": "https://hananokotoba.com/coreopsis/",
+  "general": [
+   "いつも陽気",
+   "一目惚れ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "パンジー",
+  "url": "https://hananokotoba.com/pansy/",
+  "general": [
+   "もの思い",
+   "私を思って"
+  ],
+  "variants": {
+   "紫": [
+    "思慮深い"
+   ],
+   "黄": [
+    "つつましい幸せ",
+    "田園の喜び"
+   ],
+   "白": [
+    "温順"
+   ]
+  }
+ },
+ {
+  "name": "ヒイラギ",
+  "url": "https://hananokotoba.com/hiiragi/",
+  "general": [
+   "用心深さ",
+   "先見の明",
+   "保護"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ビオラ",
+  "url": "https://hananokotoba.com/pansy/",
+  "general": [
+   "誠実",
+   "信頼",
+   "忠実",
+   "少女の恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒガンバナ",
+  "url": "https://hananokotoba.com/higanbana/",
+  "general": [
+   "悲しき思い出",
+   "あきらめ",
+   "独立",
+   "情熱"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒソップ",
+  "url": "https://hananokotoba.com/hyssop/",
+  "general": [
+   "清潔",
+   "浄化"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒペリカム",
+  "url": "https://hananokotoba.com/hypericum/",
+  "general": [
+   "きらめき",
+   "悲しみは続かない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒマラヤユキノシタ",
+  "url": "https://hananokotoba.com/himarayayukinoshita/",
+  "general": [
+   "秘めた感情",
+   "順応"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒマワリ",
+  "url": "https://hananokotoba.com/himawari/",
+  "general": [
+   "私はあなただけを見つめる",
+   "愛慕",
+   "崇拝"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒメジョオン",
+  "url": "https://hananokotoba.com/himejyoon/",
+  "general": [
+   "素朴で清楚"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒメユリ",
+  "url": "https://hananokotoba.com/himeyuri/",
+  "general": [
+   "誇り"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒヤシンス",
+  "url": "https://hananokotoba.com/hyacinth/",
+  "general": [
+   "スポーツ",
+   "ゲーム",
+   "遊び",
+   "悲しみを超えた愛"
+  ],
+  "variants": {
+   "紫": [
+    "悲しみ",
+    "悲哀",
+    "初恋のひたむきさ"
+   ],
+   "赤": [
+    "嫉妬"
+   ],
+   "ピンク": [
+    "スポーツ",
+    "ゲーム",
+    "しとやかなかわいらしさ"
+   ],
+   "白": [
+    "控えめな愛らしさ",
+    "心静かな愛"
+   ],
+   "青": [
+    "変わらぬ愛"
+   ],
+   "黄": [
+    "あなたとなら幸せ",
+    "勝負"
+   ]
+  }
+ },
+ {
+  "name": "ビヨウヤナギ",
+  "url": "https://hananokotoba.com/biyouyanagi/",
+  "general": [
+   "気高さ",
+   "多感"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ピラカンサ",
+  "url": "https://hananokotoba.com/firethorn/",
+  "general": [
+   "燃ゆる想い",
+   "美しさはあなたの魅力",
+   "防衛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヒルガオ",
+  "url": "https://hananokotoba.com/hirugao/",
+  "general": [
+   "絆",
+   "友達のよしみ",
+   "情事"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ビワ",
+  "url": "https://hananokotoba.com/biwa/",
+  "general": [
+   "治癒",
+   "あなたに打ち明ける",
+   "密かな告白"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フウセンカズラ",
+  "url": "https://hananokotoba.com/fuusenkazura/",
+  "general": [
+   "一緒に飛びたい"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フェイジョア",
+  "url": "https://hananokotoba.com/feijoa/",
+  "general": [
+   "情熱に燃える心",
+   "甘美な思い出"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フクシア",
+  "url": "https://hananokotoba.com/fuchsia/",
+  "general": [
+   "つつましい愛",
+   "信じる愛"
+  ],
+  "variants": {
+   "緋色": [
+    "好み"
+   ]
+  }
+ },
+ {
+  "name": "フクジュソウ",
+  "url": "https://hananokotoba.com/fukujyuso/",
+  "general": [
+   "幸せを招く",
+   "永久の幸福",
+   "悲しき思い出"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブーゲンビリア",
+  "url": "https://hananokotoba.com/bougainvillea/",
+  "general": [
+   "情熱",
+   "あなたは魅力に満ちている",
+   "あなたしか見えない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フジ",
+  "url": "https://hananokotoba.com/fuji/",
+  "general": [
+   "優しさ",
+   "歓迎",
+   "決して離れない",
+   "恋に酔う"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フジバカマ",
+  "url": "https://hananokotoba.com/fujibakama/",
+  "general": [
+   "ためらい",
+   "遅れ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フッキソウ",
+  "url": "https://hananokotoba.com/fukkisou/",
+  "general": [
+   "良き門出",
+   "吉事"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブッドレア",
+  "url": "https://hananokotoba.com/butterfly-bush/",
+  "general": [
+   "恋の予感",
+   "あなたを慕う"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブドウ",
+  "url": "https://hananokotoba.com/grape/",
+  "general": [
+   "陶酔",
+   "忘却",
+   "思いやり",
+   "慈善"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブバルディア",
+  "url": "https://hananokotoba.com/bouvardia/",
+  "general": [
+   "交流",
+   "親交",
+   "情熱"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フヨウ",
+  "url": "https://hananokotoba.com/fuyou/",
+  "general": [
+   "繊細な美",
+   "しとやかな恋人"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブライダルベール",
+  "url": "https://hananokotoba.com/bridalveil/",
+  "general": [
+   "幸福",
+   "願い続ける"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブラシノキ",
+  "url": "https://hananokotoba.com/burashinoki/",
+  "general": [
+   "恋の炎",
+   "はかない恋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "プラタナス（スズカケノキ）",
+  "url": "https://hananokotoba.com/platanus/",
+  "general": [
+   "天才",
+   "好奇心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フリージア",
+  "url": "https://hananokotoba.com/freesia/",
+  "general": [
+   "あどけなさ",
+   "純潔",
+   "親愛の情"
+  ],
+  "variants": {
+   "黄": [
+    "無邪気"
+   ],
+   "白": [
+    "あどけなさ"
+   ],
+   "赤": [
+    "純潔"
+   ],
+   "紫": [
+    "憧れ"
+   ]
+  }
+ },
+ {
+  "name": "プリムラ",
+  "url": "https://hananokotoba.com/primula/",
+  "general": [
+   "青春のはじまりと悲しみ",
+   "青春の恋"
+  ],
+  "variants": {
+   "赤": [
+    "美の秘密",
+    "後援のない功績"
+   ],
+   "紫": [
+    "信頼"
+   ],
+   "プリムラ・シネンシス": [
+    "永遠の愛情"
+   ],
+   "プリムラ・ポリアンサ": [
+    "富の誇り",
+    "無言の愛"
+   ],
+   "プリムラ・オブコニカ": [
+    "しとやかな人",
+    "青春の美しさ"
+   ],
+   "プリムラ・ジュリアン": [
+    "青春の喜びと悲しみ"
+   ],
+   "プリムラ・マラコイデス": [
+    "素朴",
+    "気取らない愛",
+    "運命を開く"
+   ]
+  }
+ },
+ {
+  "name": "ブルースター",
+  "url": "https://hananokotoba.com/tweedia/",
+  "general": [
+   "幸福な愛",
+   "信じあう心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブルーデイジー",
+  "url": "https://hananokotoba.com/bluedaisy/",
+  "general": [
+   "恵まれている",
+   "幸福",
+   "協力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブルーベリー",
+  "url": "https://hananokotoba.com/blueberry/",
+  "general": [
+   "実りのある人生",
+   "知性"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ブルーベル",
+  "url": "https://hananokotoba.com/bluebell/",
+  "general": [
+   "謙遜",
+   "変わらぬ心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "プルメリア",
+  "url": "https://hananokotoba.com/plumeria/",
+  "general": [
+   "気品",
+   "恵まれた人",
+   "日だまり",
+   "内気な乙女"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "フロックス",
+  "url": "https://hananokotoba.com/phlox/",
+  "general": [
+   "合意",
+   "一致"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヘクソカズラ",
+  "url": "https://hananokotoba.com/hekusokazura/",
+  "general": [
+   "人嫌い",
+   "誤解を解きたい",
+   "意外性のある"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ベゴニア",
+  "url": "https://hananokotoba.com/begonia/",
+  "general": [
+   "片想い",
+   "愛の告白",
+   "親切",
+   "幸福な日々"
+  ],
+  "variants": {
+   "赤": [
+    "公平"
+   ],
+   "白": [
+    "親切"
+   ]
+  }
+ },
+ {
+  "name": "ペチュニア",
+  "url": "https://hananokotoba.com/petunia/",
+  "general": [
+   "あなたと一緒なら心がやわらぐ",
+   "心のやすらぎ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ベニバナ",
+  "url": "https://hananokotoba.com/benibana/",
+  "general": [
+   "化粧",
+   "装い",
+   "包容力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ペラルゴニウム",
+  "url": "https://hananokotoba.com/fancy-geranium/",
+  "general": [
+   "あでやかな装い",
+   "篤い信仰"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヘリオトロープ",
+  "url": "https://hananokotoba.com/heliotrope/",
+  "general": [
+   "献身的な愛",
+   "夢中",
+   "熱望"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヘリクリサム",
+  "url": "https://hananokotoba.com/strawflower/",
+  "general": [
+   "永遠の思い出",
+   "いつまでも続く喜び"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヘリコニア",
+  "url": "https://hananokotoba.com/heliconia/",
+  "general": [
+   "注目",
+   "風変わりな人"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ベルフラワー",
+  "url": "https://hananokotoba.com/bellflower/",
+  "general": [
+   "感謝",
+   "誠実",
+   "楽しいおしゃべり"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヘレニウム",
+  "url": "https://hananokotoba.com/helenium/",
+  "general": [
+   "涙",
+   "上機嫌"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ベロニカ",
+  "url": "https://hananokotoba.com/veronica/",
+  "general": [
+   "忠実",
+   "名誉"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ベンジャミン",
+  "url": "https://hananokotoba.com/benjamin/",
+  "general": [
+   "融通のきく仲間",
+   "信頼"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ペンステモン",
+  "url": "https://hananokotoba.com/penstemon/",
+  "general": [
+   "あなたに見とれています"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ペンタス",
+  "url": "https://hananokotoba.com/pentas/",
+  "general": [
+   "希望がかなう",
+   "願い事"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ポインセチア",
+  "url": "https://hananokotoba.com/poinsettia/",
+  "general": [
+   "祝福",
+   "幸運を祈る",
+   "私の心は燃えている",
+   "清純"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ホウセンカ",
+  "url": "https://hananokotoba.com/housenka/",
+  "general": [
+   "私に触れないで",
+   "短気"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ホオズキ",
+  "url": "https://hananokotoba.com/hoozuki/",
+  "general": [
+   "偽り",
+   "ごまかし"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ボケ",
+  "url": "https://hananokotoba.com/boke/",
+  "general": [
+   "平凡",
+   "早熟",
+   "先駆者"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ボダイジュ",
+  "url": "https://hananokotoba.com/bodaijyu/",
+  "general": [
+   "夫婦愛",
+   "結婚"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ホタルブクロ",
+  "url": "https://hananokotoba.com/hotarubukuro/",
+  "general": [
+   "忠実",
+   "正義"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ボタン",
+  "url": "https://hananokotoba.com/botan/",
+  "general": [
+   "風格",
+   "富貴",
+   "恥じらい",
+   "人見知り"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ポーチュラカ",
+  "url": "https://hananokotoba.com/portulaca/",
+  "general": [
+   "いつも元気"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ホテイアオイ",
+  "url": "https://hananokotoba.com/hoteiaoi/",
+  "general": [
+   "揺れる心",
+   "恋の悲しみ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ホトケノザ",
+  "url": "https://hananokotoba.com/hotokenoza/",
+  "general": [
+   "調和",
+   "輝く心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ポトス",
+  "url": "https://hananokotoba.com/pothos/",
+  "general": [
+   "長い幸",
+   "永遠の富",
+   "華やかな明るさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ホトトギス",
+  "url": "https://hananokotoba.com/hototogisu/",
+  "general": [
+   "永遠にあなたのもの",
+   "秘めた意志"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ポピー",
+  "url": "https://hananokotoba.com/poppy/",
+  "general": [
+   "いたわり",
+   "思いやり",
+   "恋の予感",
+   "陽気で優しい"
+  ],
+  "variants": {
+   "赤": [
+    "慰め",
+    "感謝"
+   ],
+   "白": [
+    "眠り",
+    "忘却"
+   ]
+  }
+ },
+ {
+  "name": "ホワイトレースフラワー",
+  "url": "https://hananokotoba.com/whitelaceflower/",
+  "general": [
+   "可憐な心",
+   "細やかな愛情",
+   "感謝"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マーガレット",
+  "url": "https://hananokotoba.com/marguerit/",
+  "general": [
+   "恋占い",
+   "真実の愛",
+   "信頼"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マツ",
+  "url": "https://hananokotoba.com/matsu/",
+  "general": [
+   "不老長寿",
+   "哀れみ",
+   "同情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マツバギク",
+  "url": "https://hananokotoba.com/matsubagiku/",
+  "general": [
+   "怠惰",
+   "怠け者",
+   "勲功"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マツバボタン",
+  "url": "https://hananokotoba.com/matsubabotan/",
+  "general": [
+   "無邪気",
+   "可憐"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マツヨイグサ",
+  "url": "https://hananokotoba.com/matsuyoigusa/",
+  "general": [
+   "浴後の美人",
+   "気まぐれ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マトリカリア",
+  "url": "https://hananokotoba.com/matricaria/",
+  "general": [
+   "鎮静",
+   "集う喜び"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マネッチア",
+  "url": "https://hananokotoba.com/manettia/",
+  "general": [
+   "たくさん話しましょう"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "マリーゴールド",
+  "url": "https://hananokotoba.com/marigold/",
+  "general": [
+   "嫉妬",
+   "絶望",
+   "悲しみ"
+  ],
+  "variants": {
+   "黄": [
+    "健康"
+   ],
+   "オレンジ": [
+    "予言"
+   ]
+  }
+ },
+ {
+  "name": "マンサク",
+  "url": "https://hananokotoba.com/mansaku/",
+  "general": [
+   "呪文",
+   "魔力",
+   "霊感",
+   "ひらめき"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミズバショウ",
+  "url": "https://hananokotoba.com/mizubashou/",
+  "general": [
+   "美しい思い出"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミスミソウ（ユキワリソウ）",
+  "url": "https://hananokotoba.com/misumisou/",
+  "general": [
+   "自信",
+   "はにかみ屋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミセバヤ",
+  "url": "https://hananokotoba.com/misebaya/",
+  "general": [
+   "大切なあなた",
+   "つつましさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミソハギ",
+  "url": "https://hananokotoba.com/misohagi/",
+  "general": [
+   "切ないほどの愛",
+   "愛の悲しみ",
+   "慈悲"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミツバツツジ",
+  "url": "https://hananokotoba.com/mitsubatsutsuji/",
+  "general": [
+   "節制",
+   "抑制のきいた生活"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミツマタ",
+  "url": "https://hananokotoba.com/mitsumata/",
+  "general": [
+   "強靱",
+   "肉親の絆"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミニバラ",
+  "url": "https://hananokotoba.com/miniature-rose/",
+  "general": [
+   "特別の功績",
+   "果てしなき愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミモザ（アカシア）",
+  "url": "https://hananokotoba.com/mimosa/",
+  "general": [
+   "秘密の恋",
+   "友情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミヤコワスレ",
+  "url": "https://hananokotoba.com/miyakowasure/",
+  "general": [
+   "しばしの慰め",
+   "別れ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ミント",
+  "url": "https://hananokotoba.com/mint/",
+  "general": [
+   "美徳",
+   "効能"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ムクゲ",
+  "url": "https://hananokotoba.com/mukuge/",
+  "general": [
+   "信念",
+   "新しい美"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ムシトリナデシコ",
+  "url": "https://hananokotoba.com/catchfly/",
+  "general": [
+   "罠",
+   "未練"
+  ],
+  "variants": {
+   "赤": [
+    "青春の恋"
+   ],
+   "白": [
+    "裏切り"
+   ]
+  }
+ },
+ {
+  "name": "ムスカリ",
+  "url": "https://hananokotoba.com/muscari/",
+  "general": [
+   "失望",
+   "失意"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ムラサキケマン",
+  "url": "https://hananokotoba.com/murasaki-keman/",
+  "general": [
+   "喜び",
+   "あなたの助けになる"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ムラサキシキブ",
+  "url": "https://hananokotoba.com/murasakishikibu/",
+  "general": [
+   "聡明",
+   "上品",
+   "愛され上手"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ムラサキツユクサ",
+  "url": "https://hananokotoba.com/murasakitsuyukusa/",
+  "general": [
+   "尊敬しているが恋愛ではない"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "モクレン",
+  "url": "https://hananokotoba.com/mokuren/",
+  "general": [
+   "自然への愛",
+   "崇高",
+   "持続性"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "モミジアオイ",
+  "url": "https://hananokotoba.com/momijiaoi/",
+  "general": [
+   "温和",
+   "穏やかさ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "モモ",
+  "url": "https://hananokotoba.com/peach/",
+  "general": [
+   "私はあなたのとりこ",
+   "天下無敵",
+   "気立ての良さ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "モンステラ",
+  "url": "https://hananokotoba.com/monstera/",
+  "general": [
+   "うれしい便り",
+   "壮大な計画",
+   "深い関係"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "モントブレチア",
+  "url": "https://hananokotoba.com/montbretia/",
+  "general": [
+   "謙譲の美",
+   "陽気"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヤグルマギク",
+  "url": "https://hananokotoba.com/yagurumagiku/",
+  "general": [
+   "繊細",
+   "優美",
+   "教育",
+   "信頼"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヤツデ",
+  "url": "https://hananokotoba.com/yatsude/",
+  "general": [
+   "健康",
+   "分別",
+   "親しみ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヤドリギ",
+  "url": "https://hananokotoba.com/yadorigi/",
+  "general": [
+   "私にキスして",
+   "困難に打ち克つ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヤナギ",
+  "url": "https://hananokotoba.com/yanagi/",
+  "general": [
+   "従順",
+   "自由"
+  ],
+  "variants": {
+   "シダレヤナギ": [
+    "悲哀"
+   ],
+   "ネコヤナギ": [
+    "努力が報われる"
+   ]
+  }
+ },
+ {
+  "name": "ヤブラン",
+  "url": "https://hananokotoba.com/yaburan/",
+  "general": [
+   "隠された心",
+   "忍耐"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヤマブキ",
+  "url": "https://hananokotoba.com/yamabuki/",
+  "general": [
+   "気品",
+   "崇高",
+   "金運"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ヤマボウシ",
+  "url": "https://hananokotoba.com/yamaboushi/",
+  "general": [
+   "友情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユウガオ",
+  "url": "https://hananokotoba.com/yuugao/",
+  "general": [
+   "夜",
+   "はかない恋",
+   "罪"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユウゼンギク",
+  "url": "https://hananokotoba.com/new-york-aster/",
+  "general": [
+   "後知恵",
+   "老いても元気で"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユーカリ",
+  "url": "https://hananokotoba.com/eucalyptus/",
+  "general": [
+   "新生",
+   "再生",
+   "思い出"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユキノシタ",
+  "url": "https://hananokotoba.com/yukinoshita/",
+  "general": [
+   "深い愛情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユキヤナギ",
+  "url": "https://hananokotoba.com/yukiyanagi/",
+  "general": [
+   "愛らしさ",
+   "気まま",
+   "殊勝"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユキワリソウ（ミスミソウ）",
+  "url": "https://hananokotoba.com/misumisou/",
+  "general": [
+   "自信",
+   "はにかみ屋"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユズ",
+  "url": "https://hananokotoba.com/yuzu/",
+  "general": [
+   "健康美",
+   "汚れなき人",
+   "恋のため息"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユッカ",
+  "url": "https://hananokotoba.com/yucca/",
+  "general": [
+   "颯爽とした",
+   "勇壮"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ユリ",
+  "url": "https://hananokotoba.com/lily/",
+  "general": [
+   "純粋",
+   "無垢",
+   "威厳"
+  ],
+  "variants": {
+   "白": [
+    "純潔",
+    "威厳"
+   ],
+   "赤・ピンク": [
+    "虚栄心"
+   ],
+   "黄": [
+    "偽り",
+    "陽気"
+   ],
+   "オレンジ": [
+    "華麗",
+    "愉快",
+    "軽率"
+   ],
+   "カサブランカ": [
+    "威厳",
+    "純潔",
+    "高貴"
+   ],
+   "ヤマユリ": [
+    "荘厳"
+   ],
+   "テッポウユリ": [
+    "純潔",
+    "甘美",
+    "威厳"
+   ],
+   "オニユリ": [
+    "賢者",
+    "富と誇り"
+   ],
+   "ササユリ": [
+    "清浄",
+    "上品"
+   ],
+   "クルマユリ": [
+    "純潔",
+    "多才な人"
+   ],
+   "カノコユリ": [
+    "慈悲深さ",
+    "上品"
+   ],
+   "スカシユリ": [
+    "注目を浴びる",
+    "飾らぬ美"
+   ],
+   "ヒメユリ": [
+    "誇り"
+   ]
+  }
+ },
+ {
+  "name": "ユリオプスデージー",
+  "url": "https://hananokotoba.com/gray-leaved-euryops/",
+  "general": [
+   "円満な関係",
+   "夫婦円満",
+   "明るい愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ライラック",
+  "url": "https://hananokotoba.com/lilac/",
+  "general": [
+   "思い出",
+   "友情",
+   "謙虚"
+  ],
+  "variants": {
+   "紫": [
+    "恋の芽生え",
+    "初恋"
+   ],
+   "白": [
+    "青春の喜び",
+    "無邪気"
+   ]
+  }
+ },
+ {
+  "name": "ラークスパー",
+  "url": "https://hananokotoba.com/larkspur/",
+  "general": [
+   "陽気",
+   "快活"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ラナンキュラス",
+  "url": "https://hananokotoba.com/ranunculus/",
+  "general": [
+   "とても魅力的",
+   "晴れやかな魅力",
+   "光輝を放つ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ラベンダー",
+  "url": "https://hananokotoba.com/lavender/",
+  "general": [
+   "沈黙",
+   "私に答えてください",
+   "期待",
+   "不信感",
+   "疑惑"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ラン",
+  "url": "https://hananokotoba.com/ran/",
+  "general": [
+   "美しい淑女",
+   "優雅"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ランタナ",
+  "url": "https://hananokotoba.com/lantana/",
+  "general": [
+   "心変わり",
+   "合意",
+   "協力",
+   "厳格"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "リアトリス",
+  "url": "https://hananokotoba.com/liatris/",
+  "general": [
+   "燃える思い",
+   "向上心",
+   "長すぎた恋愛"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "リナリア",
+  "url": "https://hananokotoba.com/linaria/",
+  "general": [
+   "この恋に気づいて"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "リンゴ",
+  "url": "https://hananokotoba.com/apple/",
+  "general": [
+   "優先",
+   "好み",
+   "選択"
+  ],
+  "variants": {
+   "実": [
+    "誘惑",
+    "後悔"
+   ],
+   "木": [
+    "名誉"
+   ]
+  }
+ },
+ {
+  "name": "リンドウ",
+  "url": "https://hananokotoba.com/rindou/",
+  "general": [
+   "悲しんでいるあなたを愛する",
+   "正義",
+   "誠実"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ルコウソウ",
+  "url": "https://hananokotoba.com/rukousou/",
+  "general": [
+   "繊細な愛",
+   "おせっかい",
+   "でしゃばり"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ルドベキア",
+  "url": "https://hananokotoba.com/rudbeckia/",
+  "general": [
+   "正義",
+   "公平",
+   "あなたを見つめる"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ルピナス",
+  "url": "https://hananokotoba.com/lupine/",
+  "general": [
+   "想像力",
+   "いつも幸せ",
+   "貪欲",
+   "あなたは私の安らぎ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ルリタマアザミ",
+  "url": "https://hananokotoba.com/ruritamaazami/",
+  "general": [
+   "鋭敏",
+   "傷つく心"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "レモン",
+  "url": "https://hananokotoba.com/lemon/",
+  "general": [],
+  "variants": {
+   "花": [
+    "誠実な愛",
+    "思慮分別"
+   ],
+   "実": [
+    "熱情"
+   ]
+  }
+ },
+ {
+  "name": "レンギョウ",
+  "url": "https://hananokotoba.com/rengyou/",
+  "general": [
+   "期待",
+   "希望",
+   "集中力"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "レンゲソウ",
+  "url": "https://hananokotoba.com/rengeso/",
+  "general": [
+   "あなたと一緒なら苦痛がやわらぐ",
+   "心がやわらぐ"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "レンゲツツジ",
+  "url": "https://hananokotoba.com/japanese-azalea/",
+  "general": [
+   "情熱",
+   "堅実"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ロウバイ",
+  "url": "https://hananokotoba.com/roubai/",
+  "general": [
+   "ゆかしさ",
+   "慈しみ",
+   "先導",
+   "先見"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ローダンセ",
+  "url": "https://hananokotoba.com/rhodanthe/",
+  "general": [
+   "変わらぬ思い",
+   "終わりのない友情"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ロベリア",
+  "url": "https://hananokotoba.com/lobelia/",
+  "general": [
+   "悪意",
+   "謙遜"
+  ],
+  "variants": {
+   "ロベリア・カーディナリス": [
+    "卓越",
+    "優秀さ"
+   ]
+  }
+ },
+ {
+  "name": "ワイルドストロベリー",
+  "url": "https://hananokotoba.com/wildstrawberry/",
+  "general": [
+   "尊重と愛情",
+   "幸福な家庭",
+   "無邪気"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ワスレナグサ",
+  "url": "https://hananokotoba.com/wasurenagusa/",
+  "general": [
+   "真実の愛",
+   "私を忘れないで"
+  ],
+  "variants": {}
+ },
+ {
+  "name": "ワレモコウ",
+  "url": "https://hananokotoba.com/waremokou/",
+  "general": [
+   "変化",
+   "もの思い",
+   "愛慕"
+  ],
+  "variants": {}
+ }
+]

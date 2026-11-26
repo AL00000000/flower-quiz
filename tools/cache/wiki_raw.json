@@ -1,0 +1,603 @@
+{
+ "サクラ": {
+  "title": "サクラ",
+  "sents": [
+   "サクラ全般の花言葉を「精神の美」「優美な女性」、西洋では「優れた教育」も追加されるとする文献がある。"
+  ],
+  "image": null,
+  "thumb": null
+ },
+ "バラ": {
+  "title": "バラ",
+  "sents": [],
+  "image": "Mrs._Herbert_Stevens_May_2008.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mrs._Herbert_Stevens_May_2008.jpg/960px-Mrs._Herbert_Stevens_May_2008.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ヒマワリ": {
+  "title": "ヒマワリ",
+  "sents": [],
+  "image": "20180729_1018_słonecznik_4501_DxO.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20180729_1018_s%C5%82onecznik_4501_DxO.jpg/960px-20180729_1018_s%C5%82onecznik_4501_DxO.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "チューリップ": {
+  "title": "チューリップ",
+  "sents": [],
+  "image": "Mount_Fuji_and_Tulips_4.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_Fuji_and_Tulips_4.jpg/960px-Mount_Fuji_and_Tulips_4.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "アジサイ": {
+  "title": "アジサイ",
+  "sents": [
+   "アジサイの花言葉は、「移り気」「高慢」「団らん」「家族」「浮気」「無常」とされている。"
+  ],
+  "image": "Hydrangea_of_Shimoda_下田のあじさい_(2630826953).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Hydrangea_of_Shimoda_%E4%B8%8B%E7%94%B0%E3%81%AE%E3%81%82%E3%81%98%E3%81%95%E3%81%84_%282630826953%29.jpg/960px-Hydrangea_of_Shimoda_%E4%B8%8B%E7%94%B0%E3%81%AE%E3%81%82%E3%81%98%E3%81%95%E3%81%84_%282630826953%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "コスモス": {
+  "title": "コスモス",
+  "sents": [],
+  "image": "Cosmos_Kinchakuda_3.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cosmos_Kinchakuda_3.JPG/960px-Cosmos_Kinchakuda_3.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "カーネーション": {
+  "title": "カーネーション",
+  "sents": [
+   "花言葉について、「花全体としては『無垢で深い愛』だが、色によって花言葉が異なり、例えば赤は『母への愛』、白は『亡き母を偲ぶ』や『純潔の愛』、ピンクのカーネーションは『感謝』など様々な意味がある」とする文献がある。"
+  ],
+  "image": "W_carnation4051.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3b/W_carnation4051.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ユリ": {
+  "title": "ユリ",
+  "sents": [],
+  "image": "Lilium_bulbiferum.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lilium_bulbiferum.jpg/960px-Lilium_bulbiferum.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "キク": {
+  "title": "キク",
+  "sents": [],
+  "image": "Kiku_yellow01.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kiku_yellow01.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ウメ": {
+  "title": "ウメ",
+  "sents": [
+   "ウメの花言葉に、「高潔」「気品」がある。"
+  ],
+  "image": "Prunus_mume.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Prunus_mume.JPG/960px-Prunus_mume.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ツバキ": {
+  "title": "ツバキ",
+  "sents": [
+   "ツバキの花言葉は、「理想の愛」「謙遜」である。"
+  ],
+  "image": "Camellia_japonica_BotGardBln271207C.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Camellia_japonica_BotGardBln271207C.jpg/960px-Camellia_japonica_BotGardBln271207C.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "スミレ": {
+  "title": "スミレ",
+  "sents": [],
+  "image": "Viola_mandshurica_1-1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Viola_mandshurica_1-1.jpg/960px-Viola_mandshurica_1-1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "タンポポ": {
+  "title": "タンポポ",
+  "sents": [],
+  "image": "Löwenzahn_uhf.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/L%C3%B6wenzahn_uhf.JPG/960px-L%C3%B6wenzahn_uhf.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "アサガオ": {
+  "title": "アサガオ",
+  "sents": [],
+  "image": "Ipomoea_nil_Akatsukinoumi1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ipomoea_nil_Akatsukinoumi1.jpg/960px-Ipomoea_nil_Akatsukinoumi1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ラベンダー": {
+  "title": "ラベンダー",
+  "sents": [],
+  "image": "Single_lavender_flower02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Single_lavender_flower02.jpg/960px-Single_lavender_flower02.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "スイセン": {
+  "title": "スイセン",
+  "sents": [],
+  "image": "Narcissus-tazetta-0006a.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Narcissus-tazetta-0006a.jpg/960px-Narcissus-tazetta-0006a.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ガーベラ": {
+  "title": "ガーベラ",
+  "sents": [
+   "== 花言葉 ==",
+   "ガーベラの色によって花言葉の意味合いも変わってくる。"
+  ],
+  "image": "W_gabera4051.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/W_gabera4051.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "マーガレット": {
+  "title": "マーガレット",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "カスミソウ": {
+  "title": "カスミソウ",
+  "sents": [],
+  "image": "Gypsophila_elegans.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Gypsophila_elegans.jpg/960px-Gypsophila_elegans.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ヒヤシンス": {
+  "title": "ヒヤシンス",
+  "sents": [],
+  "image": "Hyacinthus_orientalis_-_Kanagawa_-_2026_March_18.jpeg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Hyacinthus_orientalis_-_Kanagawa_-_2026_March_18.jpeg/960px-Hyacinthus_orientalis_-_Kanagawa_-_2026_March_18.jpeg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "スズラン": {
+  "title": "スズラン",
+  "sents": [
+   "花言葉を「清浄」「幸福」とする文献がある。"
+  ],
+  "image": "Convallaria_majalis_-_Köhler–s_Medizinal-Pflanzen-045.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Convallaria_majalis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-045.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ハナミズキ": {
+  "title": "ハナミズキ",
+  "sents": [],
+  "image": "Benthamidia_florida7.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Benthamidia_florida7.jpg/960px-Benthamidia_florida7.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "キキョウ": {
+  "title": "キキョウ",
+  "sents": [],
+  "image": "130803_Tonomine_highland_Kamikawa_Hyogo_pref_Japan10bs5.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/130803_Tonomine_highland_Kamikawa_Hyogo_pref_Japan10bs5.jpg/960px-130803_Tonomine_highland_Kamikawa_Hyogo_pref_Japan10bs5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ナデシコ": {
+  "title": "ナデシコ",
+  "sents": [],
+  "image": "カワラナデシコ_Dianthus_superbus_var._longicalycinus.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%E3%82%AB%E3%83%AF%E3%83%A9%E3%83%8A%E3%83%87%E3%82%B7%E3%82%B3_Dianthus_superbus_var._longicalycinus.JPG/960px-%E3%82%AB%E3%83%AF%E3%83%A9%E3%83%8A%E3%83%87%E3%82%B7%E3%82%B3_Dianthus_superbus_var._longicalycinus.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "パンジー": {
+  "title": "パンジー",
+  "sents": [],
+  "image": "Pansy_aka.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Pansy_aka.jpg/960px-Pansy_aka.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ポインセチア": {
+  "title": "ポインセチア",
+  "sents": [
+   "花言葉を「祝福」「清純」「幸運を祈る」「私の心は燃えている」「聖夜」「思いやり」とする文献がある。"
+  ],
+  "image": "Poinsettia2004.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Poinsettia2004.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "シクラメン": {
+  "title": "シクラメン",
+  "sents": [
+   "これは、シクラメン（カガリビバナ）が やや下向きに花をつけることが多いことに基づいた伝説であり、この花の花言葉が「内気なはにかみ」とされているのはそのことによると考えられる。"
+  ],
+  "image": "CyclamenPink,_2004.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/CyclamenPink%2C_2004.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "クロッカス": {
+  "title": "クロッカス",
+  "sents": [],
+  "image": "Frühlingsblumen_Krokus.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Fr%C3%BChlingsblumen_Krokus.jpg/960px-Fr%C3%BChlingsblumen_Krokus.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ハイビスカス": {
+  "title": "ハイビスカス",
+  "sents": [],
+  "image": "Hibiskus_rosa-sinensis_-_Kwiat.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Hibiskus_rosa-sinensis_-_Kwiat.JPG/960px-Hibiskus_rosa-sinensis_-_Kwiat.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ジャスミン": {
+  "title": "ジャスミン",
+  "sents": [],
+  "image": "(MHNT)_Jasminum_polyanthum_–_flowers_and_buds.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%28MHNT%29_Jasminum_polyanthum_%E2%80%93_flowers_and_buds.jpg/960px-%28MHNT%29_Jasminum_polyanthum_%E2%80%93_flowers_and_buds.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ライラック": {
+  "title": "ライラック",
+  "sents": [
+   "花言葉は、「愛の芽生え」、「初恋の香り」、「青春の思い出」など。",
+   " フランスでは白いライラックが青春のシンボルで、葉がハートの形に似ていることから、若々しい友情やほのかな恋を連想させる花言葉が生まれたとされている。"
+  ],
+  "image": "Lilac_Flower&Leaves,_SC,_Vic,_13.10.2007.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg/960px-Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "フジ": {
+  "title": "フジ",
+  "sents": [],
+  "image": "Wisteria_floribunda5.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wisteria_floribunda5.jpg/960px-Wisteria_floribunda5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ボタン": {
+  "title": "ボタン",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "シャクヤク": {
+  "title": "シャクヤク",
+  "sents": [],
+  "image": "Paeonia_lactiflora_Pink_Hawaiian_Coral.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Paeonia_lactiflora_Pink_Hawaiian_Coral.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ハス": {
+  "title": "ハス",
+  "sents": [],
+  "image": "GyodaAncientlotus.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/GyodaAncientlotus.jpg/960px-GyodaAncientlotus.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ハナショウブ": {
+  "title": "ハナショウブ",
+  "sents": [],
+  "image": "Iris_ensata_cv_kumoinogan.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Iris_ensata_cv_kumoinogan.jpg/960px-Iris_ensata_cv_kumoinogan.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "アヤメ": {
+  "title": "アヤメ",
+  "sents": [],
+  "image": "Iris_sanguinea_01.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Iris_sanguinea_01.JPG/960px-Iris_sanguinea_01.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "カキツバタ": {
+  "title": "カキツバタ",
+  "sents": [],
+  "image": "Kakitsubata1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kakitsubata1.jpg/960px-Kakitsubata1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ヒガンバナ": {
+  "title": "ヒガンバナ",
+  "sents": [
+   "花言葉",
+   "ヒガンバナの花言葉を「情熱」「独立」「再会」「あきらめ」「悲しい思い出」「旅情」とする文献がある。"
+  ],
+  "image": "Lycoris_radiata_-_Kinchakuda_2018_-_1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Lycoris_radiata_-_Kinchakuda_2018_-_1.jpg/960px-Lycoris_radiata_-_Kinchakuda_2018_-_1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "キンモクセイ": {
+  "title": "キンモクセイ",
+  "sents": [
+   "キンモクセイの花言葉は、「初恋」「陶酔」「謙遜」「真実」とされる。"
+  ],
+  "image": "Osmanthus_fragrans_(orange_flowers).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Osmanthus_fragrans_%28orange_flowers%29.jpg/960px-Osmanthus_fragrans_%28orange_flowers%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ナノハナ": {
+  "title": "なのはな",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "レンゲソウ": {
+  "title": "ゲンゲ",
+  "sents": [],
+  "image": "ゲンゲ.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/%E3%82%B2%E3%83%B3%E3%82%B2.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "クローバー": {
+  "title": "クローバー",
+  "sents": [],
+  "image": "シロツメクサ.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E3%82%B7%E3%83%AD%E3%83%84%E3%83%A1%E3%82%AF%E3%82%B5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ワスレナグサ": {
+  "title": "ワスレナグサ",
+  "sents": [
+   "花言葉の「真実の愛」「私を忘れないで下さい」も、この伝説に由来する。"
+  ],
+  "image": "Myosotis_palustris_a1.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/60/Myosotis_palustris_a1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "スイートピー": {
+  "title": "スイートピー",
+  "sents": [],
+  "image": "Lathyrus_odoratus4.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lathyrus_odoratus4.jpg/960px-Lathyrus_odoratus4.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ダリア": {
+  "title": "ダリア",
+  "sents": [
+   "花言葉は優雅、華麗、威厳、気品等がある。"
+  ],
+  "image": "DahliaDahlstarSunsetPink.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/DahliaDahlstarSunsetPink.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "クチナシ": {
+  "title": "クチナシ",
+  "sents": [
+   "花言葉は、「優雅」「喜びを運ぶ」「幸せを運ぶ」「清潔」「私は幸せ」「胸に秘めた愛」。"
+  ],
+  "image": "Gardenia_jasminoides_in_Mount_Yagi_2008-06-13.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gardenia_jasminoides_in_Mount_Yagi_2008-06-13.jpg/960px-Gardenia_jasminoides_in_Mount_Yagi_2008-06-13.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ラナンキュラス": {
+  "title": "キンポウゲ属",
+  "sents": [],
+  "image": "Ranunculus_repens_LC0036.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ranunculus_repens_LC0036.jpg/960px-Ranunculus_repens_LC0036.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "アネモネ": {
+  "title": "アネモネ",
+  "sents": [],
+  "image": "W_anemone4031.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/22/W_anemone4031.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ポピー": {
+  "title": "ポピー",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "アマリリス": {
+  "title": "アマリリス",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "ブーゲンビリア": {
+  "title": "ブーゲンビリア",
+  "sents": [
+   "花言葉を「情熱」とする文献がある。"
+  ],
+  "image": "2013-07-18_My_An_Onsen_Resort_ミーアン温泉_DSCF1299.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2013-07-18_My_An_Onsen_Resort_%E3%83%9F%E3%83%BC%E3%82%A2%E3%83%B3%E6%B8%A9%E6%B3%89_DSCF1299.jpg/960px-2013-07-18_My_An_Onsen_Resort_%E3%83%9F%E3%83%BC%E3%82%A2%E3%83%B3%E6%B8%A9%E6%B3%89_DSCF1299.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "プルメリア": {
+  "title": "プルメリア",
+  "sents": [],
+  "image": "Frangipani_flowers.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Frangipani_flowers.jpg/960px-Frangipani_flowers.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ストック": {
+  "title": "ストック",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "キンセンカ": {
+  "title": "キンセンカ",
+  "sents": [],
+  "image": "Calendula_officinalis1.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Calendula_officinalis1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "マリーゴールド": {
+  "title": "マリーゴールド",
+  "sents": [],
+  "image": "French_marigold.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/French_marigold.jpg/960px-French_marigold.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "サルビア": {
+  "title": "サルビア",
+  "sents": [],
+  "image": "2023-10-21_15_29_06_Scarlet_sage_flowers_along_Montague_Avenue_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2023-10-21_15_29_06_Scarlet_sage_flowers_along_Montague_Avenue_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-2023-10-21_15_29_06_Scarlet_sage_flowers_along_Montague_Avenue_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ペチュニア": {
+  "title": "ペチュニア",
+  "sents": [],
+  "image": "Petunia_hybrida_01.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Petunia_hybrida_01.JPG/960px-Petunia_hybrida_01.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ゼラニウム": {
+  "title": "テンジクアオイ属",
+  "sents": [],
+  "image": "Rose_Geranium_-_cluster.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rose_Geranium_-_cluster.jpg/960px-Rose_Geranium_-_cluster.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ベゴニア": {
+  "title": "ベゴニア",
+  "sents": [],
+  "image": "ベゴニア2.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E3%83%99%E3%82%B4%E3%83%8B%E3%82%A22.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "アイリス": {
+  "title": "アイリス",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "フリージア": {
+  "title": "フリージア",
+  "sents": [],
+  "image": "Freesia_refracta.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Freesia_refracta.jpg/960px-Freesia_refracta.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "デイジー": {
+  "title": "デイジー",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "カモミール": {
+  "title": "カモミール",
+  "sents": [
+   "== 花言葉 ==",
+   "カモミールの花言葉を、「逆境に耐える」とする文献がある。"
+  ],
+  "image": "Chamomile@original_size.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Chamomile%40original_size.jpg/960px-Chamomile%40original_size.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ローズマリー": {
+  "title": "ローズマリー",
+  "sents": [
+   "花言葉は「追憶」、「思い出」、「記憶」、「貞節」、「変わらぬ愛」、「誠実」、「親切」、「私を思って」、「静かな力強さ」、「あなたは私を蘇らせる」。"
+  ],
+  "image": "ChristianBauer_flowering_rosemary.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ChristianBauer_flowering_rosemary.jpg/960px-ChristianBauer_flowering_rosemary.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ハナニラ": {
+  "title": "ハナニラ",
+  "sents": [],
+  "image": "Ipheion_uniflorum10.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ipheion_uniflorum10.jpg/960px-Ipheion_uniflorum10.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ネモフィラ": {
+  "title": "ネモフィラ",
+  "sents": [
+   "ネモフィラ属共通の花言葉を「可憐」「貴方を赦す」「何処でも成功を」「初恋」などとする文献がある。"
+  ],
+  "image": "Baby_blue-eyes,_Calf_Canyon.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Baby_blue-eyes%2C_Calf_Canyon.jpg/960px-Baby_blue-eyes%2C_Calf_Canyon.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ツツジ": {
+  "title": "ツツジ",
+  "sents": [],
+  "image": "Azalea_of_Maizuru.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Azalea_of_Maizuru.jpg/960px-Azalea_of_Maizuru.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "サザンカ": {
+  "title": "サザンカ",
+  "sents": [
+   "花言葉は「愛嬌、永遠の愛、ひたむきな愛」。"
+  ],
+  "image": "Camellia_sasanqua_SZ83.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Camellia_sasanqua_SZ83.png/960px-Camellia_sasanqua_SZ83.png?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "モクレン": {
+  "title": "モクレン",
+  "sents": [
+   "=== 季語・花言葉 ===",
+   "モクレン（シモクレン）の花言葉は、「自然への愛」や「恩恵」とする文献がある。"
+  ],
+  "image": "Magnolia_liliiflora3.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Magnolia_liliiflora3.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "コブシ": {
+  "title": "コブシ",
+  "sents": [
+   "コブシの花言葉は「愛らしさ」、「友情」、「信頼」である。"
+  ],
+  "image": "W_kobusi5041.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/W_kobusi5041.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "エーデルワイス": {
+  "title": "エーデルワイス",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "ミモザ": {
+  "title": "ミモザ",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "ルピナス": {
+  "title": "ルピナス属",
+  "sents": [],
+  "image": "Lupinus_polyphyllus_UA_2015_G5.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lupinus_polyphyllus_UA_2015_G5.jpg/960px-Lupinus_polyphyllus_UA_2015_G5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "カラー": {
+  "title": "カラー",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "オダマキ": {
+  "title": "オダマキ属",
+  "sents": [],
+  "image": "Aquilegia_flabellata_var._pumila_5.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Aquilegia_flabellata_var._pumila_5.JPG/960px-Aquilegia_flabellata_var._pumila_5.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "リンドウ": {
+  "title": "リンドウ",
+  "sents": [],
+  "image": "W_rindou1111.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d5/W_rindou1111.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ススキ": {
+  "title": "ススキ",
+  "sents": [],
+  "image": "Japanese_pampas_grass_ススキの穂波PB080105.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Japanese_pampas_grass_%E3%82%B9%E3%82%B9%E3%82%AD%E3%81%AE%E7%A9%82%E6%B3%A2PB080105.jpg/960px-Japanese_pampas_grass_%E3%82%B9%E3%82%B9%E3%82%AD%E3%81%AE%E7%A9%82%E6%B3%A2PB080105.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ハギ": {
+  "title": "ハギ",
+  "sents": [],
+  "image": "Lespedeza_ja03.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Lespedeza_ja03.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ナズナ": {
+  "title": "ナズナ",
+  "sents": [],
+  "image": "Capsella_bursa-pastoris_03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Capsella_bursa-pastoris_03.jpg/960px-Capsella_bursa-pastoris_03.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ヤマブキ": {
+  "title": "ヤマブキ",
+  "sents": [
+   "ヤマブキの花言葉は、「気品」である。"
+  ],
+  "image": "Kerria_japonica_001_JPN.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kerria_japonica_001_JPN.jpg/960px-Kerria_japonica_001_JPN.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ノウゼンカズラ": {
+  "title": "ノウゼンカズラ",
+  "sents": [],
+  "image": "CampsisGrandiflora.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/CampsisGrandiflora.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "サルスベリ": {
+  "title": "サルスベリ",
+  "sents": [
+   "サルスベリの花言葉を、「雄弁」「活動」「世話好き」などとする文献がある。"
+  ],
+  "image": "Lagerstroemia_indica_Blanco1.207-cropped.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lagerstroemia_indica_Blanco1.207-cropped.jpg/960px-Lagerstroemia_indica_Blanco1.207-cropped.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "ムクゲ": {
+  "title": "ムクゲ",
+  "sents": [],
+  "image": "Hibiscus_syriacus_2.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hibiscus_syriacus_2.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "フヨウ": {
+  "title": "フヨウ",
+  "sents": [],
+  "image": "Hibiscus_mutabilis.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hibiscus_mutabilis.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ブルースター": {
+  "title": "ブルースター",
+  "sents": [],
+  "image": null,
+  "thumb": null
+ },
+ "デルフィニウム": {
+  "title": "デルフィニウム属",
+  "sents": [],
+  "image": "Delphinium_sp1.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Delphinium_sp1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "トルコキキョウ": {
+  "title": "ユーストマ",
+  "sents": [],
+  "image": "Eustoma_grandiflorum_purple_02.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/Eustoma_grandiflorum_purple_02.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "セントポーリア": {
+  "title": "セントポーリア",
+  "sents": [
+   "花言葉は『小さな愛』"
+  ],
+  "image": "Purple_African_Violet_Top.JPG",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Purple_African_Violet_Top.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "ケイトウ": {
+  "title": "ケイトウ",
+  "sents": [],
+  "image": "Keitou.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Keitou.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "センニチコウ": {
+  "title": "センニチコウ",
+  "sents": [],
+  "image": "Gomphrena_globosa1.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Gomphrena_globosa1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ }
+}
