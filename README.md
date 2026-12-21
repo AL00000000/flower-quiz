@@ -18,3 +18,8 @@ python tools/build_data.py          # flowers.json
 python tools/deploy_pages.py        # gh-pages ブランチへ公開
 ```
 「よく見る花」の範囲は `tools/famous.txt` を編集。写真の確認は `python tools/contact_sheet.py famous <出力先>`。
+
+## 開いたままのページの自動更新
+
+`update.js` が3分おき（とタブに戻ったとき）に公開中のファイルを確かめ、中身が変わっていたら、ホームにいるときだけ自動で読み込み直す。版の番号などを手で上げる必要はなく、ふだんどおり公開すれば届く。
+読み込み直してよい画面は `window.canReload()` で決めている。`update.js` は shikiho-quiz・easy-hayaoshi-quiz・melody-quiz・flower-quiz で同じファイルなので、直すときは4つとも直す。

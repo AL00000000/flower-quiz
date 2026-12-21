@@ -313,3 +313,6 @@ function playEffect(ok) {
 }
 
 init();
+
+// 新しい版が出たとき、自動で読み込み直してよい画面か（update.js）。ホームだけ
+window.canReload = () => $('#screen-home').classList.contains('active');

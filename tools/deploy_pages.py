@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 run = lambda *a, **k: subprocess.run(a, check=True, **k)
 shutil.rmtree(DIST, ignore_errors=True); os.makedirs(DIST)
-for f in ["index.html", "app.js", "style.css", "flowers.json"]:
+for f in ["index.html", "app.js", "update.js", "style.css", "flowers.json"]:
     shutil.copy(os.path.join(ROOT, f), DIST)
 shutil.copytree(os.path.join(ROOT, "images"), os.path.join(DIST, "images"))
 open(os.path.join(DIST, ".nojekyll"), "w").close()
