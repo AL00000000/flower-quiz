@@ -4,7 +4,11 @@ import os, shutil, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 run = lambda *a, **k: subprocess.run(a, check=True, **k)
-shutil.rmtree(DIST, ignore_errors=True); os.makedirs(DIST)
+def writable(fn, path, _):  # Windows では .git の中の読み取り専用ファイルがそのままでは消せない
+    os.chmod(path, 0o700); fn(path)
+if os.path.isdir(DIST):
+    shutil.rmtree(DIST, onexc=writable)
+os.makedirs(DIST)
 for f in ["index.html", "app.js", "update.js", "style.css", "flowers.json"]:
     shutil.copy(os.path.join(ROOT, f), DIST)
 shutil.copytree(os.path.join(ROOT, "images"), os.path.join(DIST, "images"))
